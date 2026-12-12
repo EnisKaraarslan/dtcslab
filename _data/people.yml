@@ -26,8 +26,8 @@ faculty:
     title: { tr: "Dr.", en: "Dr." }
     role: { tr: "Araştırmacı", en: "Researcher" }
     topic:
-      tr: "Bilim kurgu ve sorumlu yapay zekâ"
-      en: "Science fiction and responsible AI"
+      tr: "Bilim kurgu ve sorumlu yapay zekâ, SDFP Stüdyo lideri"
+      en: "Science fiction and responsible AI, SDFP Studio leader"
 
   - name: "Senem Yazıcı Yılmaz"
     title: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." }
