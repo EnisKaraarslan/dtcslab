@@ -27,7 +27,7 @@
         tr: "Lise Bilim Buluşmaları"
         en: "Highschool Science Meetings "
       when: { tr: "2025", en: "2025" }
-      slides: "https://eniskaraarslan.github.io/dtcslab/assets/presentations/2025-Karaarslan-Sunum-Tübitak-SiberGüvenlikFelsefesineGiris.pdf"
+      slides: "2025-Karaarslan-Sunum-Tübitak-SiberGüvenlikFelsefesineGiris.pdf"
 
 - year: 2024
   list:
