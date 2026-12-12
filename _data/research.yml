@@ -7,10 +7,10 @@ areas:
       tr: "Bilgi güvenliği, dijital kimlik doğrulama, blokzincir teknolojileri ve güvenlik çözümleri."
       en: "Information security, digital identity verification, blockchain technologies and security solutions."
   - tag: "02"
-    title: { tr: "Yapay Zekâ ve Görüntü İşleme", en: "Artificial Intelligence and Image Processing" }
+    title: { tr: "Yapay Zekâ ve YZ Güvenliği", en: "Artificial Intelligence and AI Security" }
     text:
-      tr: "Modern görüntü işleme yaklaşımları, uydu görüntülerinde nesne ve sabit nokta (landmark) tespiti, derin öğrenme uygulamaları."
-      en: "Modern image processing, object and landmark detection in satellite imagery, and deep learning applications."
+      tr: "Modern YZ Teknolojileri, derin öğrenme uygulamaları, YZ Güvenliği."
+      en: "Modern AI Technologies, deep learning applications and AI Security."
   - tag: "03"
     title: { tr: "Dijital Teknolojiler ve Metaverse", en: "Digital Technologies and the Metaverse" }
     text:
