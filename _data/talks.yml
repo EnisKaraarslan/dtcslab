@@ -1,0 +1,31 @@
+# ---------------------------------------------------------------
+# SUNUMLAR — yıllara göre. En yeni yıl en üstte olsun.
+# Sunum dosyasını (PDF/PPTX) assets/presentations/ klasörüne koyun ve
+# dosya adını "file" alanına yazın. Dosya yerine dış bağlantı da verilebilir.
+#
+#     - title: "Sunum başlığı"                     # özgün diliyle
+#       speakers: "Ad Soyad, Ad Soyad"
+#       event: { tr: "Etkinlik adı, Şehir", en: "Event name, City" }
+#       when:  { tr: "12 Mart 2027", en: "12 March 2027" }
+#       file: "2027-03-sunum-adi.pdf"              # assets/presentations/ içinde
+#       slides: "https://..."                      # dış slayt bağlantısı
+#       video: "https://..."                       # kayıt bağlantısı
+# ---------------------------------------------------------------
+
+- year: 2026
+  list:
+    - title: "ZKSWARM: Kuantum Dirençli Sıfır Bilgi Üyelik Kanıtı Tabanlı Uydu Sürüleri Güvenliği Protokolü"
+      event:
+        tr: "Uluslararası Astronotik Kongresi (IAC 2026)"
+        en: "International Astronautical Congress (IAC 2026)"
+      when: { tr: "2026", en: "2026" }
+
+- year: 2024
+  list:
+    - title: "Modern Görüntü İşleme Yaklaşımları ve Uygulamaları"
+      speakers: "DTCS Lab"
+      event:
+        tr: "İnova Muğla TTO semineri"
+        en: "İnova Muğla TTO seminar"
+      when: { tr: "Kasım 2024", en: "November 2024" }
+      slides: "https://tr.linkedin.com/posts/msku-digital-technologies-and-cyber-security-dtcs-lab_msk%C3%BC-teknoloji-arge-activity-7267932832130363392-J_Ws"

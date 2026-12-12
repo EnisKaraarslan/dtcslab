@@ -1,0 +1,36 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Başarılar{% else %}Achievements{% endif %}</p>
+    <h1>{% if L == "tr" %}Yarışma ve proje başarıları{% else %}Competition and project achievements{% endif %}</h1>
+    <p class="lead">
+      {%- if L == "tr" -%}
+      Öğrenci ekiplerimizin TEKNOFEST ve ulusal yarışmalarda elde ettiği dereceler.
+      {%- else -%}
+      Results achieved by our student teams at TEKNOFEST and national competitions.
+      {%- endif -%}
+    </p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    {%- for y in site.data.achievements %}
+    <div class="year-block">
+      <h2 class="year-title">{{ y.year }}</h2>
+      {%- for a in y.list %}
+      <article class="card award wide{% if a.highlight %} top{% endif %}">
+        <p class="meta"><span class="badge">{{ a.result[L] }}</span></p>
+        <h3>{{ a.contest[L] }}</h3>
+        {%- if a.project %}<p class="project">{{ a.project[L] }}</p>{% endif %}
+        {%- if a.text %}<p>{{ a.text[L] }}</p>{% endif %}
+        <p class="links">
+          {%- if a.team and a.team != "" %}<span class="team">{% if L == "tr" %}Ekip{% else %}Team{% endif %}: {{ a.team }}</span>{% endif %}
+          {%- if a.link and a.link != "" %}<a href="{{ a.link }}" rel="noopener">{% if L == "tr" %}Haber{% else %}News{% endif %} →</a>{% endif %}
+        </p>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>

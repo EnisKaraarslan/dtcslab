@@ -1,0 +1,52 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Etkinlikler{% else %}Events{% endif %}</p>
+    <h1>{% if L == "tr" %}Yıllara göre etkinliklerimiz{% else %}Our events, year by year{% endif %}</h1>
+    <p class="lead">
+      {%- if L == "tr" -%}
+      Seminerler, çalıştaylar, yarışmalar ve laboratuvar buluşmaları. Duyurular için <a href="{{ site.linkedin }}" rel="noopener">LinkedIn sayfamızı</a> takip edebilirsiniz.
+      {%- else -%}
+      Seminars, workshops, competitions and lab meetings. Follow our <a href="{{ site.linkedin }}" rel="noopener">LinkedIn page</a> for announcements.
+      {%- endif -%}
+    </p>
+    {%- if site.data.events and site.data.events.size > 0 %}
+    <p class="jump">
+      {%- for y in site.data.events %}<a href="#y{{ y.year }}">{{ y.year }}</a>{% endfor -%}
+    </p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    {%- if site.data.events and site.data.events.size > 0 %}
+      {%- for y in site.data.events %}
+    <div class="year-block" id="y{{ y.year }}">
+      <h2 class="year-title">{{ y.year }}</h2>
+      <ol class="timeline events">
+        {%- for e in y.list %}
+        <li>
+          <span class="year">{{ e.when[L] | default: y.year }}</span>
+          <div>
+            {%- if e.type %}<span class="chip">{{ e.type[L] }}</span>{% endif %}
+            <strong>{{ e.title[L] }}</strong>
+            {%- if e.text %}<p>{{ e.text[L] }}</p>{% endif %}
+            {%- if e.image and e.image != "" %}
+            <a class="shot inline" href="{{ '/assets/' | append: e.image | relative_url }}" data-caption="{{ e.title[L] }}"><img src="{{ '/assets/' | append: e.image | relative_url }}" alt="{{ e.title[L] }}" loading="lazy"></a>
+            {%- endif %}
+            <p class="links">
+              {%- if e.place %}<span class="team">{{ e.place[L] }}</span>{% endif %}
+              {%- if e.link and e.link != "" %}<a href="{{ e.link }}" rel="noopener">{% if L == "tr" %}Ayrıntı{% else %}Details{% endif %} →</a>{% endif %}
+            </p>
+          </div>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+      {%- endfor %}
+    {%- else %}
+    <p class="empty">{% if L == "tr" %}Etkinlik listesi hazırlanıyor.{% else %}The event list is being prepared.{% endif %}</p>
+    {%- endif %}
+  </div>
+</section>

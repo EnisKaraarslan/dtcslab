@@ -1,0 +1,12 @@
+# ---------------------------------------------------------------
+# GALERİ ALT YAZILARI (isteğe bağlı)
+# Fotoğrafları assets/gallery/ klasörüne atmanız yeterli; hepsi dosya
+# adına göre sıralanıp otomatik gösterilir. Alt yazı istemiyorsanız bu
+# dosyaya dokunmayın. Alt yazı için dosya adını aynen yazın:
+#
+# "dosya-adi.jpg": { tr: "Türkçe alt yazı", en: "English caption" }
+# ---------------------------------------------------------------
+
+"MSKUDTCSLAB01.jpg": { tr: "TEKNOFEST 2025 hazırlık sunumu", en: "TEKNOFEST 2025 preparation session" }
+"MSKUDTCSLAB02.jpg": { tr: "Görsel konum kestirimi üzerine çalışma toplantısı", en: "Working session on visual position estimation" }
+"MSKUDTCSLAB03.jpg": { tr: "DTCS Lab çalışma alanı, ALM", en: "DTCS Lab workspace at ALM" }

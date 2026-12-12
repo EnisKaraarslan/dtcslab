@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+# GÜNCEL EKİP
+# Yeni kişi eklemek için ilgili listeye bir blok kopyalayın.
+# Zorunlu alan yalnızca "name". Kullanmadığınız satırları silin.
+#
+#   - name: "Ad Soyad"
+#     title: { tr: "Dr.", en: "Dr." }               # unvan (isteğe bağlı)
+#     role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+#     topic: { tr: "Çalışma konusu", en: "Research topic" }
+#     photo: "ad-soyad.jpg"                         # assets/people/ içine koyun
+#     url: "https://..."                            # kişisel sayfa / LinkedIn
+#
+# Mezun olan/ayrılan kişiyi buradan silip _data/alumni.yml dosyasına taşıyın.
+# ---------------------------------------------------------------
+
+faculty:
+  - name: "Enis Karaarslan"
+    title: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." }
+    role: { tr: "Laboratuvar Yöneticisi", en: "Lab Director" }
+    topic:
+      tr: "Bilgisayar Mühendisliği · Siber Güvenlik Anabilim Dalı"
+      en: "Computer Engineering · Division of Cyber Security"
+    url: "https://www.mu.edu.tr/tr/personel/eniskaraarslan"
+
+  - name: "Gözde Ersoy"
+    title: { tr: "Dr.", en: "Dr." }
+    role: { tr: "Araştırmacı", en: "Researcher" }
+    topic:
+      tr: "Bilim kurgu ve sorumlu yapay zekâ"
+      en: "Science fiction and responsible AI"
+
+  - name: "Senem Yazıcı Yılmaz"
+    title: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." }
+    role: { tr: "Araştırmacı", en: "Researcher" }
+    topic:
+      tr: "Turizm teknolojileri ve girişimcilik"
+      en: "Tourism technologies and entrepreneurship"
+
+students:
+  - name: "Efe Eftekin"
+  - name: "Murat Görkem Kahya"
+  - name: "Mehmet Mikayil Karaman"
+  - name: "Pınar Kürtünlüoğlu"
+  - name: "Mehmed Emre Özdemir"
+  - name: "Yusuf Buğra Tanay"

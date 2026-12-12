@@ -1,0 +1,49 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Araştırma{% else %}Research{% endif %}</p>
+    {%- if L == "tr" %}
+    <h1>Araştırma alanları ve çalışma grupları</h1>
+    <p class="lead">Teknik çalışmaları, teknolojinin toplumsal ve disiplinlerarası etkileriyle birlikte ele alıyoruz.</p>
+    {%- else %}
+    <h1>Research areas and working groups</h1>
+    <p class="lead">We study the technical work together with its social and interdisciplinary impact.</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Araştırma alanları{% else %}Research areas{% endif %}</p>
+    <div class="grid three">
+      {%- for a in site.data.research.areas %}
+      <article class="card area">
+        <span class="tag">{{ a.tag }}</span>
+        <h3>{{ a.title[L] }}</h3>
+        <p>{{ a.text[L] }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Çalışma grupları{% else %}Working groups{% endif %}</p>
+    <div class="grid two">
+      {%- for g in site.data.research.groups %}
+      <article class="card">
+        <h3>{{ g.title[L] }}</h3>
+        <p>{{ g.text[L] }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="note">
+      {%- if L == "tr" -%}
+      Çalışma gruplarımız ortak projelere açıktır. Birlikte çalışmak için <a href="mailto:{{ site.email }}">{{ site.email }}</a> adresine yazabilirsiniz.
+      {%- else -%}
+      Our working groups are open to joint projects. To work with us, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
+      {%- endif -%}
+    </p>
+  </div>
+</section>

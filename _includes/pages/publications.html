@@ -1,0 +1,41 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Yayınlar{% else %}Publications{% endif %}</p>
+    <h1>{% if L == "tr" %}Seçilmiş yayınlar{% else %}Selected publications{% endif %}</h1>
+    <p class="lead">
+      {%- if L == "tr" -%}
+      Laboratuvar üyelerinin çalışmalarından bir seçki.
+      {%- else -%}
+      A selection of work by members of the lab.
+      {%- endif -%}
+    </p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    {%- if site.data.publications and site.data.publications.size > 0 %}
+      {%- for y in site.data.publications %}
+    <div class="year-block">
+      <h2 class="year-title">{{ y.year }}</h2>
+      <ol class="pubs">
+        {%- for p in y.list %}
+        <li>
+          <p class="cite"><span class="authors">{{ p.authors }}</span> <strong>{{ p.title }}</strong>. <em>{{ p.venue }}</em>{% if y.year %}, {{ y.year }}{% endif %}.</p>
+          <p class="links">
+            {%- if p.type %}<span class="chip">{{ p.type[L] | default: p.type }}</span>{% endif %}
+            {%- if p.doi and p.doi != "" %}<a href="https://doi.org/{{ p.doi }}" rel="noopener">DOI</a>{% endif %}
+            {%- if p.url and p.url != "" %}<a href="{{ p.url }}" rel="noopener">{% if L == "tr" %}Bağlantı{% else %}Link{% endif %}</a>{% endif %}
+            {%- if p.pdf and p.pdf != "" %}<a href="{{ '/assets/presentations/' | append: p.pdf | relative_url }}">PDF</a>{% endif %}
+          </p>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+      {%- endfor %}
+    {%- else %}
+    <p class="empty">{% if L == "tr" %}Yayın listesi hazırlanıyor.{% else %}The publication list is being prepared.{% endif %}</p>
+    {%- endif %}
+  </div>
+</section>

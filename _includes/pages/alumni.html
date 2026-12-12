@@ -1,0 +1,34 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Ekip{% else %}People{% endif %}</p>
+    <h1>{% if L == "tr" %}Eski üyelerimiz{% else %}Alumni{% endif %}</h1>
+    <p class="lead">
+      {%- if L == "tr" -%}
+      Laboratuvarımızda çalışmış, bugün yoluna başka yerlerde devam eden arkadaşlarımız.
+      {%- else -%}
+      People who worked in the lab and have since moved on.
+      {%- endif -%}
+    </p>
+    <p class="tabs">
+      {%- for n in site.data.nav -%}
+        {%- if n.ref == "people" %}<a href="{{ n[L] | relative_url }}">{% if L == "tr" %}Güncel üyeler{% else %}Current members{% endif %}</a>{% endif -%}
+        {%- if n.ref == "alumni" %}<a class="on" href="{{ n[L] | relative_url }}">{{ n.label[L] }}</a>{% endif -%}
+      {%- endfor -%}
+    </p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    {%- if site.data.alumni and site.data.alumni.size > 0 %}
+    <div class="grid three people">
+      {%- for p in site.data.alumni %}
+      {% include person.html %}
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <p class="empty">{% if L == "tr" %}Bu liste hazırlanıyor.{% else %}This list is being prepared.{% endif %}</p>
+    {%- endif %}
+  </div>
+</section>

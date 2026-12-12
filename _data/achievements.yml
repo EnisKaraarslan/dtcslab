@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------
+# BAŞARILAR — yıllara göre. En yeni yıl en üstte olsun.
+# Yeni başarı eklemek için ilgili yılın "list" bölümüne blok ekleyin;
+# yeni yıl için "- year: 2027" ile yeni bir grup açın.
+#
+#     - result:  { tr: "Türkiye Birincisi", en: "National Winner" }
+#       highlight: true                 # kırmızı rozet (birincilik vb.)
+#       contest: { tr: "Yarışma adı", en: "Competition name" }
+#       project: { tr: "Proje adı", en: "Project name" }
+#       text:    { tr: "Kısa açıklama", en: "Short description" }
+#       team: "Ad Soyad, Ad Soyad"
+#       link: "https://..."             # haber bağlantısı (isteğe bağlı)
+# ---------------------------------------------------------------
+
+- year: 2025
+  list:
+    - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
+      contest:
+        tr: "TEKNOFEST 2025 · Güvenli Uydu Haberleşmesi Yarışması"
+        en: "TEKNOFEST 2025 · Secure Satellite Communication Competition"
+      project:
+        tr: "ZKSWARM — Kuantum Dirençli Sıfır Bilgi Üyelik Kanıtı Tabanlı Uydu Sürüleri Güvenliği Protokolü"
+        en: "ZKSWARM — A Quantum-Resistant Zero-Knowledge Membership Proof Based Security Protocol for Satellite Swarms"
+      text:
+        tr: "Drone, İHA ve uydu sürülerinin kendi aralarındaki iletişimi için merkeziyetsiz ve kuantum sonrası döneme dayanıklı bir güvenlik altyapısı. Proje TÜBİTAK 2209 desteği aldı ve IAC 2026 kongresinde sunuldu."
+        en: "A decentralised, post-quantum-resilient security infrastructure for communication within drone, UAV and satellite swarms. The project received TÜBİTAK 2209 support and was presented at IAC 2026."
+      team: "Murat Görkem Kahya, Arda Karahan"
+      link: "https://tdb.mu.edu.tr/tr/haber/msku-teknofest%E2%80%99te-uydu-guvenligi-projesiyle-finalde!-71907"
+
+    - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
+      contest:
+        tr: "TEKNOFEST 2025 · Havacılıkta Yapay Zekâ Yarışması"
+        en: "TEKNOFEST 2025 · Artificial Intelligence in Aviation Competition"
+      text:
+        tr: "Uçan otonom araçların kamera görüntülerinden insan ve taşıt tespiti ile çarpışma önleme; GPS devre dışı kaldığında yalnızca görsel veriyle konum kestirimi."
+        en: "Detecting people and vehicles from the cameras of autonomous aerial vehicles to avoid collisions, and estimating position from visual data alone when GPS is unavailable."
+      team: "Ahmet Alan, Ulaş Mert Toy"
+      link: "https://tdb.mu.edu.tr/tr/haber/teknofest-2025%E2%80%99te-msku-ruzgari--havacilikta-yapay-zeka-projesi-de-finale-kaldi-72020"
+
+- year: 2024
+  list:
+    - result: { tr: "Türkiye Birincisi", en: "National Winner" }
+      highlight: true
+      contest: { tr: "SAYZEK Datathon", en: "SAYZEK Datathon" }
+      text:
+        tr: "Savunma Sanayii Yapay Zekâ Yetenek Kümelenmesi'nin (SAYZEK) düzenlediği yarışmada, uydu görüntülerinde konum takibi için sabit noktaları tespit eden proje."
+        en: "A project detecting landmarks in satellite imagery for position tracking, in the datathon organised by the Defence Industry AI Talent Cluster (SAYZEK)."
+      team: "Ahmet Alan"
+      link: "https://ee.mu.edu.tr/tr/haber/bilgisayar-muhendisligi-ogrencimiz-turkiye-birincisi-68174"
+
+- year: 2023
+  list:
+    - result: { tr: "Türkiye Birincisi", en: "National Winner" }
+      highlight: true
+      contest:
+        tr: "TEKNOFEST · TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması — Sosyal Yenilik ve Girişimcilik"
+        en: "TEKNOFEST · TÜBİTAK 2242 University Students Research Project Competition — Social Innovation and Entrepreneurship"
+      project:
+        tr: "LunaJo — Merkeziyetsiz Tasarım ve Tedarik Sistemi"
+        en: "LunaJo — A Decentralised Design and Supply System"
+      text:
+        tr: "Tasarım ve üretim süreçlerinde aracıları kaldırarak müşterileri, tasarımcıları ve üreticileri akıllı sözleşmeler üzerinden bir araya getiren sistem. Laboratuvarın “MSKÜ ALM Metaverse Laboratuvarı” adıyla çalıştığı dönemde geliştirildi."
+        en: "A system that removes intermediaries from design and manufacturing by bringing customers, designers and producers together through smart contracts. Developed while the lab operated as the “MSKU ALM Metaverse Lab”."
+      team: "Ömer Furkan Berber, Ahmet Davut Atlı, İbrahim Eser"
+      link: "https://muhendislik.mu.edu.tr/tr/haber/bilgisayar-muhendisligi-bolumu-ogrencilerimiz-teknofest-2023te-birincilik-odulu-kazandi-62334"

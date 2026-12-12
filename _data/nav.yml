@@ -1,0 +1,57 @@
+# Üst menü. Sıra buradaki sıradır. menu: false olanlar menüde görünmez
+# (sayfa yine de vardır; alt bilgi ve ilgili sayfalardan bağlantı verilir).
+- ref: home
+  label: { tr: "Ana Sayfa", en: "Home" }
+  tr: /
+  en: /en/
+  menu: false
+- ref: about
+  label: { tr: "Hakkında", en: "About" }
+  tr: /hakkinda/
+  en: /en/about/
+  menu: true
+- ref: research
+  label: { tr: "Araştırma", en: "Research" }
+  tr: /arastirma/
+  en: /en/research/
+  menu: true
+- ref: people
+  label: { tr: "Ekip", en: "People" }
+  tr: /ekip/
+  en: /en/people/
+  menu: true
+- ref: alumni
+  label: { tr: "Eski Üyeler", en: "Alumni" }
+  tr: /eski-uyeler/
+  en: /en/alumni/
+  menu: false
+- ref: publications
+  label: { tr: "Yayınlar", en: "Publications" }
+  tr: /yayinlar/
+  en: /en/publications/
+  menu: true
+- ref: achievements
+  label: { tr: "Başarılar", en: "Achievements" }
+  tr: /basarilar/
+  en: /en/achievements/
+  menu: true
+- ref: events
+  label: { tr: "Etkinlikler", en: "Events" }
+  tr: /etkinlikler/
+  en: /en/events/
+  menu: true
+- ref: talks
+  label: { tr: "Sunumlar", en: "Talks" }
+  tr: /sunumlar/
+  en: /en/talks/
+  menu: true
+- ref: gallery
+  label: { tr: "Galeri", en: "Gallery" }
+  tr: /galeri/
+  en: /en/gallery/
+  menu: true
+- ref: contact
+  label: { tr: "İletişim", en: "Contact" }
+  tr: /iletisim/
+  en: /en/contact/
+  menu: true

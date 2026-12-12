@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------
+# ETKİNLİKLER — yıllara göre. En yeni yıl en üstte olsun.
+# Yeni etkinlik: ilgili yılın "list" bölümünün başına blok ekleyin.
+# Yeni yıl: en üste "- year: 2027" ve altına "list:" ekleyin.
+#
+#     - when:  { tr: "12 Mart 2027", en: "12 March 2027" }
+#       type:  { tr: "Seminer", en: "Seminar" }      # Seminer / Çalıştay / Yarışma / Ziyaret ...
+#       title: { tr: "Etkinlik adı", en: "Event title" }
+#       text:  { tr: "Kısa açıklama", en: "Short description" }
+#       place: { tr: "Yer", en: "Venue" }
+#       image: "img/etkinlik-foto.jpg"   # assets/ içindeki yol (isteğe bağlı)
+#       link: "https://..."              # duyuru / haber bağlantısı (isteğe bağlı)
+# ---------------------------------------------------------------
+
+- year: 2026
+  list:
+    - when: { tr: "2026", en: "2026" }
+      type: { tr: "Kongre", en: "Congress" }
+      title:
+        tr: "ZKSWARM çalışması IAC 2026'da sunuldu"
+        en: "ZKSWARM presented at IAC 2026"
+      text:
+        tr: "Uydu sürülerinin güvenliği üzerine çalışmamız Uluslararası Astronotik Kongresi'nde (IAC 2026) sunuldu."
+        en: "Our work on satellite swarm security was presented at the International Astronautical Congress (IAC 2026)."
+
+- year: 2025
+  list:
+    - when: { tr: "Eylül 2025", en: "September 2025" }
+      type: { tr: "Yarışma", en: "Competition" }
+      title:
+        tr: "TEKNOFEST 2025 İstanbul: iki ekibimiz Türkiye finalinde"
+        en: "TEKNOFEST 2025 Istanbul: two of our teams in the national finals"
+      text:
+        tr: "Güvenli Uydu Haberleşmesi ve Havacılıkta Yapay Zekâ yarışmalarında iki ekibimiz üniversitemizi finalde temsil etti."
+        en: "Two teams represented our university in the finals of the Secure Satellite Communication and AI in Aviation competitions."
+      place: { tr: "İstanbul", en: "Istanbul" }
+
+    - when: { tr: "Ağustos 2025", en: "August 2025" }
+      type: { tr: "Çalışma toplantısı", en: "Working session" }
+      title:
+        tr: "TEKNOFEST 2025 final hazırlık sunumları"
+        en: "TEKNOFEST 2025 finals preparation sessions"
+      text:
+        tr: "Finalist ekiplerimiz yarışma öncesinde çalışmalarını laboratuvarda sundu ve birlikte değerlendirdik."
+        en: "Our finalist teams presented and reviewed their work in the lab ahead of the competition."
+      place: { tr: "DTCS Lab, ALM", en: "DTCS Lab, ALM" }
+      image: "gallery/MSKUDTCSLAB02.jpg"
+
+- year: 2024
+  list:
+    - when: { tr: "Kasım 2024", en: "November 2024" }
+      type: { tr: "Seminer", en: "Seminar" }
+      title:
+        tr: "Modern Görüntü İşleme Yaklaşımları ve Uygulamaları"
+        en: "Modern Image Processing Approaches and Applications"
+      text:
+        tr: "İnova Muğla TTO iş birliğiyle düzenlenen seminerde laboratuvar üyelerimiz akademisyen ve öğrencilerle bilgi paylaşımında bulundu."
+        en: "In a seminar organised with İnova Muğla TTO, lab members shared their work with academics and students."
+      link: "https://tr.linkedin.com/posts/msku-digital-technologies-and-cyber-security-dtcs-lab_msk%C3%BC-teknoloji-arge-activity-7267932832130363392-J_Ws"
+
+- year: 2023
+  list:
+    - when: { tr: "Nisan 2023", en: "April 2023" }
+      type: { tr: "Yarışma", en: "Competition" }
+      title:
+        tr: "LunaJo projesi TEKNOFEST 2023'te Türkiye birincisi"
+        en: "LunaJo wins first place at TEKNOFEST 2023"
+      text:
+        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması, Sosyal Yenilik ve Girişimcilik kategorisi."
+        en: "TÜBİTAK 2242 University Students Research Project Competition, Social Innovation and Entrepreneurship category."
+
+- year: 2021
+  list:
+    - when: { tr: "2021", en: "2021" }
+      type: { tr: "Kuruluş", en: "Founding" }
+      title:
+        tr: "MSKÜ Metaverse Araştırma Grubu kuruldu"
+        en: "MSKU Metaverse Research Group founded"
+      text:
+        tr: "Laboratuvar, çalışmalarına MSKÜ Metaverse Araştırma Grubu / Laboratuvarı adıyla başladı."
+        en: "The lab began its activities as the MSKU Metaverse Research Group / Lab."

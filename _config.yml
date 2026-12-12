@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------
+# MSKÜ DTCS Lab — site ayarları
+# Depo adı "dtcslab" ise adres: https://eniskaraarslan.github.io/dtcslab
+# ---------------------------------------------------------------
+title: "MSKÜ DTCS Lab"
+url: "https://eniskaraarslan.github.io"
+baseurl: "/dtcslab"        # depo adını değiştirirseniz burayı da değiştirin
+
+# İletişim bilgileri (tüm sayfalarda buradan okunur)
+email: "enis.karaarslan@mu.edu.tr"
+linkedin: "https://www.linkedin.com/company/105439828/"
+github: ""                 # örn. "https://github.com/..." (boşsa gösterilmez)
+alm_url: "https://alm.mu.edu.tr/tr/tematik-alan-laboratuvar-listesi-8673"
+map_url: "https://harita.mu.edu.tr"
+
+# assets/gallery klasörüne atılan her dosya otomatik olarak galeriye girer
+defaults:
+  - scope:
+      path: "assets/gallery"
+    values:
+      gallery: true
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

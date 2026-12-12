@@ -1,0 +1,83 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Hakkında{% else %}About{% endif %}</p>
+    {%- if L == "tr" %}
+    <h1>MSKÜ ALM Dijital Teknolojiler ve Siber Güvenlik (DTCS) Laboratuvarı</h1>
+    <p class="lead">Muğla Sıtkı Koçman Üniversitesi Araştırma Laboratuvarları Merkezi (ALM) bünyesinde, <strong>Bilişim ve Veri</strong> tematik alanındaki proje bazlı araştırma laboratuvarlarından biriyiz.</p>
+    {%- else %}
+    <h1>MSKU ALM Digital Technologies and Cyber Security (DTCS) Lab</h1>
+    <p class="lead">We are one of the project-based research laboratories in the <strong>Informatics and Data</strong> thematic area of the Research Laboratories Center (ALM) at Muğla Sıtkı Koçman University.</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose-grid">
+    <div class="prose">
+      {%- if L == "tr" %}
+      <h2>Biz kimiz?</h2>
+      <p>Laboratuvarımız yalnızca teknik altyapıya değil, teknolojinin disiplinlerarası ve toplumsal boyutlarına da odaklanır. Başta Mühendislik Fakültesi Bilgisayar Mühendisliği olmak üzere farklı disiplinlerden lisans ve lisansüstü öğrenciler Ar-Ge projelerinde etkin olarak yer alır.</p>
+      <p>Çalışmalar Doç. Dr. Enis Karaarslan (MSKÜ Bilgisayar Mühendisliği Bölümü, Siber Güvenlik Anabilim Dalı) yönetiminde yürütülür.</p>
+
+      <h2>Danışmanlık</h2>
+      <p>Laboratuvarda her yıl çok sayıda öğrenci çalışmasına danışmanlık veriyoruz:</p>
+      <ul>
+        <li>Bilgisayar Mühendisliği lisans bitirme tezleri</li>
+        <li>TÜBİTAK 2209-A ve 2209-B öğrenci projeleri</li>
+        <li>TEKNOFEST yarışma takımları</li>
+        <li>Yapay Zekâ ABD ve Bilgisayar Mühendisliği ABD yüksek lisans tezleri</li>
+      </ul>
+      {%- else %}
+      <h2>Who we are</h2>
+      <p>The lab looks beyond technical infrastructure to the interdisciplinary and social dimensions of technology. Undergraduate and graduate students from different disciplines, above all from Computer Engineering in the Faculty of Engineering, take an active part in our R&amp;D projects.</p>
+      <p>The lab is directed by Assoc. Prof. Dr. Enis Karaarslan (MSKU Department of Computer Engineering, Division of Cyber Security).</p>
+
+      <h2>Supervision</h2>
+      <p>Each year the lab supervises a large number of student projects:</p>
+      <ul>
+        <li>Computer Engineering undergraduate theses</li>
+        <li>TÜBİTAK 2209-A and 2209-B student research projects</li>
+        <li>TEKNOFEST competition teams</li>
+        <li>MSc theses in the Artificial Intelligence and Computer Engineering graduate programmes</li>
+      </ul>
+      {%- endif %}
+    </div>
+
+    <aside>
+      <h2 class="side-title">{% if L == "tr" %}Tarihçe{% else %}History{% endif %}</h2>
+      <ol class="timeline">
+        {%- if L == "tr" %}
+        <li><span class="year">2021</span><div><strong>MSKÜ Metaverse Araştırma Grubu</strong><p>Laboratuvar, çalışmalarına Metaverse Araştırma Grubu / Laboratuvarı adıyla başladı.</p></div></li>
+        <li><span class="year">2023</span><div><strong>TEKNOFEST Türkiye birinciliği</strong><p>LunaJo projesi TÜBİTAK 2242 yarışmasında birinci oldu.</p></div></li>
+        <li><span class="year">DTCS</span><div><strong>Dijital Teknolojiler ve Siber Güvenlik Laboratuvarı</strong><p>Kapsamını genişleten laboratuvar bugünkü adını aldı.</p></div></li>
+        <li><span class="year">2025</span><div><strong>İki TEKNOFEST finali</strong><p>Uydu güvenliği ve havacılıkta yapay zekâ projeleriyle Türkiye finalleri.</p></div></li>
+        {%- else %}
+        <li><span class="year">2021</span><div><strong>MSKU Metaverse Research Group</strong><p>The lab began its work as the Metaverse Research Group / Lab.</p></div></li>
+        <li><span class="year">2023</span><div><strong>First place at TEKNOFEST</strong><p>The LunaJo project won the TÜBİTAK 2242 competition.</p></div></li>
+        <li><span class="year">DTCS</span><div><strong>Digital Technologies and Cyber Security Lab</strong><p>With a wider scope, the lab took its current name.</p></div></li>
+        <li><span class="year">2025</span><div><strong>Two TEKNOFEST finals</strong><p>National finals with projects on satellite security and AI in aviation.</p></div></li>
+        {%- endif %}
+      </ol>
+    </aside>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">{% if L == "tr" %}Konum{% else %}Location{% endif %}</p>
+      {%- if L == "tr" %}
+      <h2>ALM binası, tematik kat</h2>
+      <p>Muğla Sıtkı Koçman Üniversitesi yerleşkesi, Araştırma Laboratuvarları Merkezi (ALM), 48000 Kötekli / Menteşe, Muğla. Bina, İnova Muğla TTO ile yan yanadır.</p>
+      {%- else %}
+      <h2>ALM building, thematic floor</h2>
+      <p>Muğla Sıtkı Koçman University campus, Research Laboratories Center (ALM), 48000 Kötekli / Menteşe, Muğla, Türkiye. The building is next to İnova Muğla TTO.</p>
+      {%- endif %}
+      <p class="more"><a href="{{ site.map_url }}" rel="noopener">{% if L == "tr" %}MSKÜ Konum Servisi'nde aç{% else %}Open in the MSKU campus map{% endif %} →</a></p>
+    </div>
+    <a class="shot map" href="{{ '/assets/img/konum-haritasi.jpg' | relative_url }}" data-caption="{% if L == 'tr' %}Araştırma Laboratuvarları Merkezi (ALM){% else %}Research Laboratories Center (ALM){% endif %}">
+      <img src="{{ '/assets/img/konum-haritasi.jpg' | relative_url }}" alt="{% if L == 'tr' %}Yerleşke haritasında ALM binasının konumu{% else %}Location of the ALM building on the campus map{% endif %}" loading="lazy">
+    </a>
+  </div>
+</section>

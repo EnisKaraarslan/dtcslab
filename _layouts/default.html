@@ -1,0 +1,84 @@
+{%- assign L = page.lang | default: "tr" -%}
+{%- if L == "tr" -%}{%- assign home = "/" -%}{%- else -%}{%- assign home = "/en/" -%}{%- endif -%}
+<!doctype html>
+<html lang="{{ L }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.ref != "home" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: page.title }}">
+  <link rel="alternate" hreflang="{{ L }}" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+  {%- if page.alt %}
+  <link rel="alternate" hreflang="{% if L == 'tr' %}en{% else %}tr{% endif %}" href="{{ site.url }}{{ site.baseurl }}{{ page.alt }}">
+  {%- endif %}
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">{% if L == "tr" %}İçeriğe geç{% else %}Skip to content{% endif %}</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="{{ home | relative_url }}" aria-label="{{ site.title }}">
+        <span class="brand-mark">DTCS</span><span class="brand-text">Lab<small>MSKÜ · ALM</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="{% if L == 'tr' %}Menü{% else %}Menu{% endif %}">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        {%- for n in site.data.nav -%}
+          {%- if n.menu %}
+        <a href="{{ n[L] | relative_url }}"{% if n.ref == page.ref %} class="on" aria-current="page"{% endif %}>{{ n.label[L] }}</a>
+          {%- endif -%}
+        {%- endfor %}
+        {%- if page.alt %}
+        <a class="lang" href="{{ page.alt | relative_url }}" lang="{% if L == 'tr' %}en{% else %}tr{% endif %}">{% if L == "tr" %}EN{% else %}TR{% endif %}</a>
+        {%- endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <div class="brand brand-foot"><span class="brand-mark">DTCS</span><span class="brand-text">Lab</span></div>
+        <p>
+          {%- if L == "tr" -%}
+          MSKÜ ALM Dijital Teknolojiler ve Siber Güvenlik Laboratuvarı<br>Muğla Sıtkı Koçman Üniversitesi, Araştırma Laboratuvarları Merkezi, Kötekli / Menteşe, Muğla
+          {%- else -%}
+          MSKU ALM Digital Technologies and Cyber Security Lab<br>Muğla Sıtkı Koçman University, Research Laboratories Center, Kötekli / Menteşe, Muğla, Türkiye
+          {%- endif -%}
+        </p>
+      </div>
+      <div class="foot-links">
+        {%- for n in site.data.nav %}
+        <a href="{{ n[L] | relative_url }}">{{ n.label[L] }}</a>
+        {%- endfor %}
+      </div>
+      <div class="foot-links">
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a href="{{ site.linkedin }}" rel="noopener">LinkedIn</a>
+        {%- if site.github and site.github != "" %}
+        <a href="{{ site.github }}" rel="noopener">GitHub</a>
+        {%- endif %}
+        <a href="{{ site.alm_url }}" rel="noopener">MSKÜ ALM</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="{% if L == 'tr' %}Kapat{% else %}Close{% endif %}">×</button>
+    <button class="lb-prev" aria-label="{% if L == 'tr' %}Önceki{% else %}Previous{% endif %}">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-next" aria-label="{% if L == 'tr' %}Sonraki{% else %}Next{% endif %}">›</button>
+  </div>
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>

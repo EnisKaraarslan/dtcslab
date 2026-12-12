@@ -1,0 +1,30 @@
+{%- assign L = page.lang | default: "tr" -%}
+{%- comment -%}
+  assets/gallery klasöründeki bütün dosyalar, dosya adına göre sıralanıp gösterilir.
+  Alt yazılar (isteğe bağlı) _data/gallery.yml dosyasından okunur.
+{%- endcomment -%}
+{%- assign pics = site.static_files | where: "gallery", true | sort: "path" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Galeri{% else %}Gallery{% endif %}</p>
+    <h1>{% if L == "tr" %}Laboratuvardan kareler{% else %}Scenes from the lab{% endif %}</h1>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    {%- if pics.size > 0 %}
+    <div class="shots">
+      {%- for f in pics %}
+      {%- assign cap = site.data.gallery[f.name] %}
+      <a class="shot" href="{{ f.path | relative_url }}" data-caption="{{ cap[L] }}">
+        <img src="{{ f.path | relative_url }}" alt="{{ cap[L] | default: 'DTCS Lab' }}" loading="lazy">
+        {%- if cap %}<span class="cap">{{ cap[L] }}</span>{% endif %}
+      </a>
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <p class="empty">{% if L == "tr" %}Galeri hazırlanıyor.{% else %}The gallery is being prepared.{% endif %}</p>
+    {%- endif %}
+  </div>
+</section>

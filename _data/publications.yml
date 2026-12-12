@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------
+# SEÇİLMİŞ YAYINLAR — yıllara göre. En yeni yıl en üstte olsun.
+# Aşağıdaki örneğin başındaki "#" işaretlerini kaldırıp doldurun.
+# Zorunlu alanlar: authors, title, venue. Diğerleri isteğe bağlı.
+#
+# - year: 2026
+#   list:
+#     - authors: "Soyad, A., Soyad, B., Karaarslan, E."
+#       title: "Makalenin başlığı"
+#       venue: "Dergi / Konferans adı, cilt(sayı), sayfa"
+#       type: { tr: "Dergi makalesi", en: "Journal article" }   # Bildiri / Kitap bölümü / Patent ...
+#       doi: "10.1234/abcd.2026.001"        # yalnızca DOI numarası
+#       url: "https://..."                  # DOI yoksa bağlantı
+#       pdf: "makale.pdf"                   # assets/presentations/ içine konursa
+#
+#     - authors: "..."
+#       title: "..."
+#       venue: "..."
+#
+# - year: 2025
+#   list:
+#     - authors: "..."
+#       title: "..."
+#       venue: "..."
+# ---------------------------------------------------------------

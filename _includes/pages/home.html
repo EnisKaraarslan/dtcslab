@@ -1,0 +1,124 @@
+{%- assign L = page.lang | default: "tr" -%}
+{%- assign pics = site.static_files | where: "gallery", true | sort: "path" -%}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">MSKÜ · ALM · {% if L == "tr" %}Bilişim ve Veri{% else %}Informatics and Data{% endif %}</p>
+      {%- if L == "tr" %}
+      <h1>Dijital Teknolojiler ve <em>Siber Güvenlik</em> Laboratuvarı</h1>
+      <p class="lead">Siber güvenlik, yapay zekâ ve merkeziyetsiz sistemler üzerine çalışan; lisans ve lisansüstü öğrencilerin Ar-Ge projelerinde birlikte ürettiği, proje odaklı bir araştırma laboratuvarıyız.</p>
+      {%- else %}
+      <h1>Digital Technologies and <em>Cyber Security</em> Lab</h1>
+      <p class="lead">A project-driven research lab working on cyber security, artificial intelligence and decentralised systems, where undergraduate and graduate students build R&amp;D projects together.</p>
+      {%- endif %}
+      <p class="actions">
+        {%- for n in site.data.nav -%}
+          {%- if n.ref == "research" %}<a class="btn" href="{{ n[L] | relative_url }}">{% if L == "tr" %}Araştırmalarımız{% else %}Our research{% endif %}</a>{% endif -%}
+          {%- if n.ref == "contact" %}<a class="btn ghost" href="{{ n[L] | relative_url }}">{% if L == "tr" %}Bize katılın{% else %}Join us{% endif %}</a>{% endif -%}
+        {%- endfor -%}
+      </p>
+    </div>
+    <figure class="hero-photo">
+      <img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="{% if L == 'tr' %}DTCS Lab çalışma alanı{% else %}The DTCS Lab workspace{% endif %}">
+      <figcaption>{% if L == "tr" %}ALM binası, tematik kat{% else %}ALM building, thematic floor{% endif %}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Araştırma alanları{% else %}Research areas{% endif %}</p>
+    <div class="grid three">
+      {%- for a in site.data.research.areas %}
+      <article class="card area">
+        <span class="tag">{{ a.tag }}</span>
+        <h3>{{ a.title[L] }}</h3>
+        <p>{{ a.text[L] }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">{% if L == "tr" %}Çalışma grupları{% else %}Working groups{% endif %}</p>
+      <h2>{% if L == "tr" %}Şu sıralar üzerinde çalıştıklarımız{% else %}What we are working on now{% endif %}</h2>
+      <p>
+        {%- if L == "tr" -%}
+        Çalışma gruplarımız öğrencilerden ve araştırmacılardan oluşur; ortak projelere ve iş birliklerine açığız.
+        {%- else -%}
+        Our working groups bring students and researchers together, and we are open to joint projects and collaborations.
+        {%- endif -%}
+      </p>
+    </div>
+    <ul class="groups">
+      {%- for g in site.data.research.groups %}
+      <li><strong>{{ g.title[L] }}</strong><span>{{ g.text[L] }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Öne çıkan başarılar{% else %}Highlights{% endif %}</p>
+    <div class="grid three">
+      {%- for y in site.data.achievements limit: 2 -%}
+        {%- for a in y.list limit: 2 %}
+      <article class="card award{% if a.highlight %} top{% endif %}">
+        <p class="meta"><span class="year">{{ y.year }}</span><span class="badge">{{ a.result[L] }}</span></p>
+        <h3>{{ a.contest[L] }}</h3>
+        {%- if a.project %}<p>{{ a.project[L] }}</p>{% endif %}
+      </article>
+        {%- endfor -%}
+      {%- endfor %}
+    </div>
+    <p class="more">
+      {%- for n in site.data.nav -%}
+        {%- if n.ref == "achievements" %}<a href="{{ n[L] | relative_url }}">{% if L == "tr" %}Tüm başarılar{% else %}All achievements{% endif %} →</a>{% endif -%}
+      {%- endfor -%}
+    </p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Son etkinlikler{% else %}Recent events{% endif %}</p>
+    <div class="grid three">
+      {%- for y in site.data.events limit: 2 -%}
+        {%- for e in y.list limit: 2 %}
+      <article class="card news">
+        <p class="meta"><span class="year">{{ e.when[L] | default: y.year }}</span>{% if e.type %}<span class="chip">{{ e.type[L] }}</span>{% endif %}</p>
+        <h3>{{ e.title[L] }}</h3>
+      </article>
+        {%- endfor -%}
+      {%- endfor %}
+    </div>
+    <p class="more">
+      {%- for n in site.data.nav -%}
+        {%- if n.ref == "events" %}<a href="{{ n[L] | relative_url }}">{% if L == "tr" %}Tüm etkinlikler{% else %}All events{% endif %} →</a>{% endif -%}
+      {%- endfor -%}
+    </p>
+  </div>
+</section>
+
+{%- if pics.size > 0 %}
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Laboratuvardan{% else %}From the lab{% endif %}</p>
+    <div class="shots strip">
+      {%- for f in pics limit: 3 %}
+      {%- assign cap = site.data.gallery[f.name] %}
+      <a class="shot" href="{{ f.path | relative_url }}" data-caption="{{ cap[L] }}"><img src="{{ f.path | relative_url }}" alt="{{ cap[L] | default: 'DTCS Lab' }}" loading="lazy"></a>
+      {%- endfor %}
+    </div>
+    <p class="more">
+      {%- for n in site.data.nav -%}
+        {%- if n.ref == "gallery" %}<a href="{{ n[L] | relative_url }}">{% if L == "tr" %}Galeri{% else %}Gallery{% endif %} →</a>{% endif -%}
+      {%- endfor -%}
+    </p>
+  </div>
+</section>
+{%- endif %}

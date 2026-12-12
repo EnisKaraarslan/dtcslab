@@ -1,0 +1,64 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Sunumlar{% else %}Talks{% endif %}</p>
+    <h1>{% if L == "tr" %}Sunumlar ve konuşmalar{% else %}Talks and presentations{% endif %}</h1>
+    <p class="lead">
+      {%- if L == "tr" -%}
+      Laboratuvar üyelerinin kongre, seminer ve çalıştaylarda yaptığı sunumlar; varsa slayt ve kayıt bağlantılarıyla.
+      {%- else -%}
+      Presentations given by lab members at congresses, seminars and workshops, with slides and recordings where available.
+      {%- endif -%}
+    </p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    {%- if site.data.talks and site.data.talks.size > 0 %}
+      {%- for y in site.data.talks %}
+    <div class="year-block">
+      <h2 class="year-title">{{ y.year }}</h2>
+      <ul class="talks">
+        {%- for s in y.list %}
+        <li>
+          <div>
+            <strong>{{ s.title }}</strong>
+            <p>
+              {%- if s.speakers and s.speakers != "" %}{{ s.speakers }} · {% endif -%}
+              {%- if s.event %}{{ s.event[L] | default: s.event }}{% endif -%}
+              {%- if s.when %} · {{ s.when[L] | default: s.when }}{% endif -%}
+            </p>
+          </div>
+          <p class="links">
+            {%- if s.file and s.file != "" %}<a class="pill" href="{{ '/assets/presentations/' | append: s.file | relative_url }}">{% if L == "tr" %}Slaytlar{% else %}Slides{% endif %} ↓</a>{% endif %}
+            {%- if s.slides and s.slides != "" %}<a class="pill" href="{{ s.slides }}" rel="noopener">{% if L == "tr" %}Bağlantı{% else %}Link{% endif %} →</a>{% endif %}
+            {%- if s.video and s.video != "" %}<a class="pill" href="{{ s.video }}" rel="noopener">{% if L == "tr" %}Kayıt{% else %}Recording{% endif %} →</a>{% endif %}
+          </p>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+      {%- endfor %}
+    {%- else %}
+    <p class="empty">{% if L == "tr" %}Sunum listesi hazırlanıyor.{% else %}The list of talks is being prepared.{% endif %}</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Podcast</p>
+      <h2>Bilim Kurgu mu Bilim Gelecek mi?</h2>
+      <p>
+        {%- if L == "tr" -%}
+        Dr. Gözde Ersoy'un hazırladığı podcast serisi. Şimdiye kadar dört bölüm yayımlandı.
+        {%- else -%}
+        A podcast series by Dr. Gözde Ersoy (in Turkish; the title asks whether it is “science fiction or the science of the future”). Four episodes have been released so far.
+        {%- endif -%}
+      </p>
+    </div>
+    <p class="more center"><a class="btn" href="https://creators.spotify.com/pod/show/gozde-ersoy/episodes/" rel="noopener">{% if L == "tr" %}Bölümleri dinle{% else %}Listen to the episodes{% endif %}</a></p>
+  </div>
+</section>

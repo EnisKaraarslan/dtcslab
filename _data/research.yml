@@ -1,0 +1,36 @@
+# Araştırma alanları ve çalışma grupları (Ana sayfa + Araştırma sayfası)
+
+areas:
+  - tag: "01"
+    title: { tr: "Siber Güvenlik ve Blokzincir", en: "Cyber Security and Blockchain" }
+    text:
+      tr: "Bilgi güvenliği, dijital kimlik doğrulama, blokzincir teknolojileri ve güvenlik çözümleri."
+      en: "Information security, digital identity verification, blockchain technologies and security solutions."
+  - tag: "02"
+    title: { tr: "Yapay Zekâ ve Görüntü İşleme", en: "Artificial Intelligence and Image Processing" }
+    text:
+      tr: "Modern görüntü işleme yaklaşımları, uydu görüntülerinde nesne ve sabit nokta (landmark) tespiti, derin öğrenme uygulamaları."
+      en: "Modern image processing, object and landmark detection in satellite imagery, and deep learning applications."
+  - tag: "03"
+    title: { tr: "Dijital Teknolojiler ve Metaverse", en: "Digital Technologies and the Metaverse" }
+    text:
+      tr: "Sanal ortam teknolojileri ve bu ortamların psikoloji, ekonomi ve hukuk gibi alanlardaki disiplinlerarası etkileri."
+      en: "Virtual environment technologies and their interdisciplinary impact on psychology, economics and law."
+
+groups:
+  - title: { tr: "Yapay Zekâ Ajanları ve Ajan Tabanlı YZ Güvenliği", en: "AI Agent and Agentic AI Security" }
+    text:
+      tr: "Yapay zekâ ajanlarının ve ajan tabanlı sistemlerin güvenliği."
+      en: "Security of AI agents and agentic systems."
+  - title: { tr: "Sürü Güvenliği", en: "Swarm Security" }
+    text:
+      tr: "İHA ve uydu sürülerinde güvenli, merkeziyetsiz ve kuantum sonrası döneme dayanıklı iletişim."
+      en: "Secure, decentralised and post-quantum-resilient communication for UAV and satellite swarms."
+  - title: { tr: "Yapay Zekâ ile Sentetik Veri Üretimi", en: "Synthetic Data Generation with AI" }
+    text:
+      tr: "Yapay zekâ yöntemleriyle sentetik veri üretimi ve değerlendirilmesi."
+      en: "Generating and evaluating synthetic data with AI methods."
+  - title: { tr: "Gelecek Olasılıkları için Spekülatif Tasarım (SDFP)", en: "Speculative Design for Future Possibilities (SDFP)" }
+    text:
+      tr: "Teknolojinin olası geleceklerini spekülatif tasarım yöntemleriyle tartışmak."
+      en: "Exploring possible technological futures through speculative design."

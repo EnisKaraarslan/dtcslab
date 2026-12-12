@@ -1,0 +1,72 @@
+{%- assign L = page.lang | default: "tr" -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}İletişim{% else %}Contact{% endif %}</p>
+    <h1>{% if L == "tr" %}Bize ulaşın, bize katılın{% else %}Get in touch, join us{% endif %}</h1>
+    <p class="lead">
+      {%- if L == "tr" -%}
+      Ortak proje, tez çalışması ya da yarışma takımı için bizimle iletişime geçebilirsiniz.
+      {%- else -%}
+      Contact us about joint projects, thesis work or competition teams.
+      {%- endif -%}
+    </p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split top">
+    <div>
+      <dl class="contact">
+        <dt>{% if L == "tr" %}Laboratuvar yöneticisi{% else %}Lab director{% endif %}</dt>
+        <dd>{% if L == "tr" %}Doç. Dr.{% else %}Assoc. Prof. Dr.{% endif %} Enis Karaarslan<br>
+          {%- if L == "tr" -%}
+          MSKÜ Mühendislik Fakültesi, Bilgisayar Mühendisliği Bölümü, Siber Güvenlik Anabilim Dalı
+          {%- else -%}
+          MSKU Faculty of Engineering, Department of Computer Engineering, Division of Cyber Security
+          {%- endif -%}
+        </dd>
+        <dt>{% if L == "tr" %}E-posta{% else %}Email{% endif %}</dt>
+        <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+        <dt>{% if L == "tr" %}Adres{% else %}Address{% endif %}</dt>
+        <dd>
+          {%- if L == "tr" -%}
+          Muğla Sıtkı Koçman Üniversitesi, Araştırma Laboratuvarları Merkezi (ALM), Tematik Kat<br>48000 Kötekli / Menteşe, Muğla
+          {%- else -%}
+          Muğla Sıtkı Koçman University, Research Laboratories Center (ALM), Thematic Floor<br>48000 Kötekli / Menteşe, Muğla, Türkiye
+          {%- endif -%}
+        </dd>
+        <dt>{% if L == "tr" %}Duyurular{% else %}Announcements{% endif %}</dt>
+        <dd><a href="{{ site.linkedin }}" rel="noopener">LinkedIn · MSKU DTCS Lab</a>
+          {%- if site.github and site.github != "" %}<br><a href="{{ site.github }}" rel="noopener">GitHub</a>{% endif %}
+        </dd>
+        <dt>{% if L == "tr" %}Kurumsal{% else %}Institutional{% endif %}</dt>
+        <dd><a href="{{ site.alm_url }}" rel="noopener">{% if L == "tr" %}MSKÜ ALM tematik alan laboratuvar listesi{% else %}MSKU ALM thematic laboratories list{% endif %}</a></dd>
+      </dl>
+    </div>
+    <div>
+      <a class="shot map" href="{{ '/assets/img/konum-haritasi.jpg' | relative_url }}" data-caption="{% if L == 'tr' %}Araştırma Laboratuvarları Merkezi (ALM){% else %}Research Laboratories Center (ALM){% endif %}">
+        <img src="{{ '/assets/img/konum-haritasi.jpg' | relative_url }}" alt="{% if L == 'tr' %}Yerleşke haritasında ALM binasının konumu{% else %}Location of the ALM building on the campus map{% endif %}" loading="lazy">
+      </a>
+      <p class="more"><a href="{{ site.map_url }}" rel="noopener">{% if L == "tr" %}MSKÜ Konum Servisi'nde aç{% else %}Open in the MSKU campus map{% endif %} →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Bize katılın{% else %}Join us{% endif %}</p>
+    <div class="grid two">
+      {%- if L == "tr" %}
+      <article class="card"><h3>Lisans öğrencileri</h3><p>Bitirme tezi, TÜBİTAK 2209-A/B projesi ya da TEKNOFEST takımı için çalışma gruplarımızdan birine katılabilirsiniz.</p></article>
+      <article class="card"><h3>Yüksek lisans öğrencileri</h3><p>Yapay Zekâ ve Bilgisayar Mühendisliği anabilim dallarında tez danışmanlığı için ilgi alanınızı kısaca anlatan bir e-posta gönderin.</p></article>
+      <article class="card"><h3>Araştırmacılar</h3><p>Farklı disiplinlerden araştırmacılarla ortak yayın ve proje başvurularına açığız.</p></article>
+      <article class="card"><h3>Kurumlar ve sektör</h3><p>Siber güvenlik, yapay zekâ ve merkeziyetsiz sistemler alanlarında ortak Ar-Ge çalışmaları için bize yazın.</p></article>
+      {%- else %}
+      <article class="card"><h3>Undergraduate students</h3><p>Join one of our working groups for a graduation thesis, a TÜBİTAK 2209-A/B project or a TEKNOFEST team.</p></article>
+      <article class="card"><h3>MSc students</h3><p>For thesis supervision in the Artificial Intelligence and Computer Engineering programmes, send a short email describing your interests.</p></article>
+      <article class="card"><h3>Researchers</h3><p>We welcome joint publications and project proposals with researchers from other disciplines.</p></article>
+      <article class="card"><h3>Organisations and industry</h3><p>Write to us about joint R&amp;D in cyber security, artificial intelligence and decentralised systems.</p></article>
+      {%- endif %}
+    </div>
+  </div>
+</section>

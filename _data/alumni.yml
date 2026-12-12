@@ -1,0 +1,15 @@
+# ---------------------------------------------------------------
+# ESKİ ÜYELER / MEZUNLAR
+# Aşağıdaki örnek bloğun başındaki "#" işaretlerini kaldırıp doldurun.
+# Zorunlu alan yalnızca "name". Liste, dosyadaki sırayla gösterilir.
+#
+# - name: "Ad Soyad"
+#   years: "2021–2023"                       # laboratuvarda bulunduğu dönem
+#   role:  { tr: "Lisans öğrencisi", en: "BSc student" }
+#   work:  { tr: "Laboratuvardaki çalışması / tez başlığı", en: "Work in the lab / thesis title" }
+#   now:   { tr: "Şimdi: Kurum, görev", en: "Now: Organisation, position" }
+#   url: "https://www.linkedin.com/in/..."
+#
+# - name: "İkinci Kişi"
+#   years: "2023–2025"
+# ---------------------------------------------------------------
