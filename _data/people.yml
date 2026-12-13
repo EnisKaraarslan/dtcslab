@@ -38,9 +38,17 @@ faculty:
 
 students:
   - name: "Efe Eftekin"
+  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Murat Görkem Kahya"
+  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Mehmet Mikayil Karaman"
+  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Pınar Kürtünlüoğlu"
+  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Şevval Özekinci"
+  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Mehmed Emre Özdemir"
+  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Yusuf Buğra Tanay"
+role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
