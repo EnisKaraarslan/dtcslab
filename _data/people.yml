@@ -35,8 +35,9 @@ faculty:
     topic:
       tr: "Turizm teknolojileri ve girişimcilik"
       en: "Tourism technologies and entrepreneurship"
+  
    - name: "Yalcin Golcuk"
-    title: { tr: "Doç. Dr.", en: "Prof. Dr." }
+    title: { tr: "Prof. Dr.", en: "Prof. Dr." }
     role: { tr: "Araştırmacı", en: "Researcher" }
     topic:
       tr: "Tıbbi Bilişim"
