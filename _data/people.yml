@@ -28,6 +28,8 @@ faculty:
     topic:
       tr: "Bilim kurgu ve sorumlu yapay zekâ, SDFP Stüdyo lideri"
       en: "Science fiction and responsible AI, SDFP Studio leader"
+     url: "https://www.mu.edu.tr/tr/personel/gozdeersoy"
+
 
   - name: "Senem Yazıcı Yılmaz"
     title: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." }
@@ -35,13 +37,16 @@ faculty:
     topic:
       tr: "Turizm teknolojileri ve girişimcilik"
       en: "Tourism technologies and entrepreneurship"
+    url: "https://www.mu.edu.tr/tr/personel/senemyazici"
   
-   - name: "Yalcin Golcuk"
+   - name: "Yalçın Gölcük"
     title: { tr: "Prof. Dr.", en: "Prof. Dr." }
     role: { tr: "Araştırmacı", en: "Researcher" }
     topic:
       tr: "Tıbbi Bilişim"
       en: "Medical Informatics"
+    url: "https://www.mu.edu.tr/tr/personel/yalcingolcuk"
+        
 
 students:
   - name: "Efe Eftekin"
