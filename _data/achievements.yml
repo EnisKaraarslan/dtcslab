@@ -25,7 +25,7 @@
         tr: "Drone, İHA ve uydu sürülerinin kendi aralarındaki iletişimi için merkeziyetsiz ve kuantum sonrası döneme dayanıklı bir güvenlik altyapısı. Proje TÜBİTAK 2209 desteği aldı ve IAC 2026 kongresinde sunuldu."
         en: "A decentralised, post-quantum-resilient security infrastructure for communication within drone, UAV and satellite swarms. The project received TÜBİTAK 2209 support and was presented at IAC 2026."
       team: "Murat Görkem Kahya, Arda Karahan"
-      link: "https://tdb.mu.edu.tr/tr/haber/msku-teknofest%E2%80%99te-uydu-guvenligi-projesiyle-finalde!-71907"
+      link: "https://mu.edu.tr"
 
     - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
       contest:
@@ -35,7 +35,7 @@
         tr: "Uçan otonom araçların kamera görüntülerinden insan ve taşıt tespiti ile çarpışma önleme; GPS devre dışı kaldığında yalnızca görsel veriyle konum kestirimi."
         en: "Detecting people and vehicles from the cameras of autonomous aerial vehicles to avoid collisions, and estimating position from visual data alone when GPS is unavailable."
       team: "Ahmet Alan, Ulaş Mert Toy"
-      link: "https://tdb.mu.edu.tr/tr/haber/teknofest-2025%E2%80%99te-msku-ruzgari--havacilikta-yapay-zeka-projesi-de-finale-kaldi-72020"
+      link: "https://mu.edu.tr"
 
 - year: 2024
   list:
@@ -46,7 +46,12 @@
         tr: "Savunma Sanayii Yapay Zekâ Yetenek Kümelenmesi'nin (SAYZEK) düzenlediği yarışmada, uydu görüntülerinde konum takibi için sabit noktaları tespit eden proje."
         en: "A project detecting landmarks in satellite imagery for position tracking, in the datathon organised by the Defence Industry AI Talent Cluster (SAYZEK)."
       team: "Ahmet Alan"
-      link: "https://ee.mu.edu.tr/tr/haber/bilgisayar-muhendisligi-ogrencimiz-turkiye-birincisi-68174"
+      link: "https://mu.edu.tr"
+
+    - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
+      contest:
+        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
+        en: "TÜBİTAK 2242 University Students Research Project Competition"
 
 - year: 2023
   list:
@@ -62,4 +67,57 @@
         tr: "Tasarım ve üretim süreçlerinde aracıları kaldırarak müşterileri, tasarımcıları ve üreticileri akıllı sözleşmeler üzerinden bir araya getiren sistem. Laboratuvarın “MSKÜ ALM Metaverse Laboratuvarı” adıyla çalıştığı dönemde geliştirildi."
         en: "A system that removes intermediaries from design and manufacturing by bringing customers, designers and producers together through smart contracts. Developed while the lab operated as the “MSKU ALM Metaverse Lab”."
       team: "Ömer Furkan Berber, Ahmet Davut Atlı, İbrahim Eser"
-      link: "https://muhendislik.mu.edu.tr/tr/haber/bilgisayar-muhendisligi-bolumu-ogrencilerimiz-teknofest-2023te-birincilik-odulu-kazandi-62334"
+      link: "https://mu.edu.tr"
+
+- year: 2022
+  list:
+    - result: { tr: "Ulusal Tescilli Patent", en: "National Registered Patent" }
+      highlight: true
+      contest:
+        tr: "Türk Patent ve Marka Kurumu (TÜRKPATENT)"
+        en: "Turkish Patent and Trademark Office (TURKPATENT)"
+      project:
+        tr: "Mahremiyet Korumalı Blokzincir Tabanlı Akıllı Ölçüm ve Veri Kayıt Sistemi"
+        en: "Privacy-Preserving Blockchain-Based Smart Metering and Data Recording System"
+
+    - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
+      contest:
+        tr: "TEKNOFEST · Engelsiz Yaşam Teknolojileri Yarışması"
+        en: "TEKNOFEST · Barrier-Free Living Technologies Competition"
+
+    - result: { tr: "Türkiye Finalisti (3 Proje)", en: "National Finalist (3 Projects)" }
+      contest:
+        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
+        en: "TÜBİTAK 2242 University Students Research Project Competition"
+
+- year: 2021
+  list:
+    - result: { tr: "Teşvik Ödülü", en: "Incentive Award" }
+      contest:
+        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
+        en: "TÜBİTAK 2242 University Students Research Project Competition"
+      project:
+        tr: "ETAI — Elektrik Enerjisi Piyasaları için Yapay Zekâ ile Üretim, Talep ve Fiyat Bilgisi Tahminleme Platformu"
+        en: "ETAI — AI-Based Generation, Demand and Price Forecasting Platform for Electricity Markets"
+
+- year: 2020
+  list:
+    - result: { tr: "Türkiye İkincisi", en: "National Runner-Up" }
+      highlight: true
+      contest:
+        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
+        en: "TÜBİTAK 2242 University Students Research Project Competition"
+      project:
+        tr: "STK-AKYS — Sivil Toplum Kuruluşları Afet Kaynak Yönetim Sistemi"
+        en: "STK-AKYS — Non-Governmental Organisations Disaster Resource Management System"
+
+- year: 2019
+  list:
+    - result: { tr: "Türkiye Üçüncüsü", en: "National Third Place" }
+      highlight: true
+      contest:
+        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
+        en: "TÜBİTAK 2242 University Students Research Project Competition"
+      project:
+        tr: "Elektrik Dağıtım Sistemlerinde Blokzinciri Tabanlı Mahremiyet Çözümü"
+        en: "Blockchain-Based Privacy Solution in Electricity Distribution Systems"
