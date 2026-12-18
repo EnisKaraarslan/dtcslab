@@ -20,7 +20,7 @@ faculty:
     topic:
       tr: "Bilgisayar Mühendisliği · Siber Güvenlik Anabilim Dalı"
       en: "Computer Engineering · Division of Cyber Security"
-    url: "https://mu.edu.tr"
+    url: "https://eniskaraarslan.github.io"
 
   - name: "Gözde Ersoy"
     title: { tr: "Dr.", en: "Dr." }
