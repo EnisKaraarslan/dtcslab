@@ -20,7 +20,7 @@ faculty:
     topic:
       tr: "Bilgisayar Mühendisliği · Siber Güvenlik Anabilim Dalı"
       en: "Computer Engineering · Division of Cyber Security"
-    url: "https://www.mu.edu.tr/tr/personel/eniskaraarslan"
+    url: "https://mu.edu.tr"
 
   - name: "Gözde Ersoy"
     title: { tr: "Dr.", en: "Dr." }
@@ -28,7 +28,7 @@ faculty:
     topic:
       tr: "Bilim kurgu ve sorumlu yapay zekâ, SDFP Stüdyo lideri"
       en: "Science fiction and responsible AI, SDFP Studio leader"
-    url: "https://www.mu.edu.tr/tr/personel/gozdeersoy"
+    url: "https://mu.edu.tr"
 
   - name: "Senem Yazıcı Yılmaz"
     title: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." }
@@ -36,28 +36,28 @@ faculty:
     topic:
       tr: "Turizm teknolojileri ve girişimcilik"
       en: "Tourism technologies and entrepreneurship"
-    url: "https://www.mu.edu.tr/tr/personel/senemyazici"
-  
-   - name: "Yalçın Gölcük"
+    url: "https://mu.edu.tr"
+
+  - name: "Yalçın Gölcük"
     title: { tr: "Prof. Dr.", en: "Prof. Dr." }
     role: { tr: "Araştırmacı", en: "Researcher" }
     topic:
       tr: "Tıbbi Bilişim"
       en: "Medical Informatics"
-    url: "https://www.mu.edu.tr/tr/personel/yalcingolcuk"
-        
+    url: "https://mu.edu.tr"
+
 students:
   - name: "Efe Eftekin"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Murat Görkem Kahya"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Mehmet Mikayil Karaman"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Pınar Kürtünlüoğlu"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Şevval Özekinci"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Mehmed Emre Özdemir"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
   - name: "Yusuf Buğra Tanay"
-  role:  { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
+    role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" }
