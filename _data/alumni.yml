@@ -17,8 +17,8 @@
 - name: "Ahmet Yusuf Alan"
   role: { tr: "Lisans", en: "BSc" }
   work:
-    tr: "SAYZEK Datathon Türkiye birincisi (2024) · TEKNOFEST 2025 Havacılıkta Yapay Zekâ finalisti"
-    en: "National winner, SAYZEK Datathon (2024) · finalist, TEKNOFEST 2025 AI in Aviation"
+    tr: "SAYZEK Datathon Türkiye birincisi (2024) · SAYZEK-ATP 2024–2025 konu birincisi · TEKNOFEST 2025 Havacılıkta Yapay Zekâ finalisti"
+    en: "National winner, SAYZEK Datathon (2024) · topic winner, SAYZEK-ATP 2024–2025 · finalist, TEKNOFEST 2025 AI in Aviation"
 
 - name: "Beste Akdik"
   role: { tr: "Lisans, yüksek lisans", en: "BSc, MSc" }
