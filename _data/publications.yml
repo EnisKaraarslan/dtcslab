@@ -1,6 +1,6 @@
 # ---------------------------------------------------------------
 # SEÇİLMİŞ YAYINLAR — yıllara göre. En yeni yıl en üstte olsun.
-# Aşağıdaki örneğin başındaki "#" işaretlerini kaldırıp doldurun.
+# Yeni yayın eklemek için aşağıdaki örneğe göre bir blok ekleyin.
 # Zorunlu alanlar: authors, title, venue. Diğerleri isteğe bağlı.
 #
 # - year: 2026
@@ -23,3 +23,101 @@
 #       title: "..."
 #       venue: "..."
 # ---------------------------------------------------------------
+
+- year: 2026
+  list:
+    - authors: "Büyükdemir B. N., Köroğlu S., Ataş B., Gökırmak N., Karaarslan E."
+      title: "Data-Driven Fault Detection and Feature Selection from CAN-Bus Diagnostics in Commercial Vehicle"
+      venue: "Journal of AI, (10), 24–36"
+
+    - authors: "Suiçmez I., Duygu R., Karaarslan E."
+      title: "Privacy-Preserving Supply Chain Management Using Zero-Knowledge Proofs"
+      venue: "Journal of Emerging Computer Technologies, (6), 1–12"
+      doi: "10.57020/ject.1852519"
+
+    - authors: "Karaboga D., Karaarslan E."
+      title: "Secure Cross-Cloud Federated Learning: A Layered Defense Architecture"
+      venue: "Computer, 59(5), 45–54"
+      doi: "10.1109/MC.2025.3649076"
+
+    - authors: "Karaarslan E., Alan A. Y., Kumbalı S., Aydın Ö."
+      title: "Towards a Reliable and Sustainable RAG-Supported LLM System for Better Understanding of Atatürk’s Principles: AtamQAS"
+      venue: "İzmir Sosyal Bilimler Dergisi, 8(1), 71–88"
+      doi: "10.47899/izsbd.1974910"
+
+    - authors: "Karaarslan E."
+      title: "Using Data Science Tools: A Case Study to Identify Weak Signals"
+      venue: "Open Publications, 11(4)"
+
+
+- year: 2025
+  list:
+    - authors: "Yusuf Alan A., Karaarslan E., Aydin Ö."
+      title: "Improving LLM Reliability with RAG in Religious Question-Answering: MufassirQAS"
+      venue: "Turkish Journal of Engineering, 9(3), 544–559"
+      doi: "10.31127/tuje.1624773"
+
+    - authors: "Karaarslan E., Aydın Ö., Tınmaz H., Eken S., Narin N. G., Cali U., Özkaynar K., Gürcan Ö., Fanea-Ivanovici M., Güçlütürk O. G., et al."
+      title: "Shaping the Future of Metaverse Research: Innovation, Collaboration, and Journal of Metaverse’s Academic Impact"
+      venue: "Journal of Metaverse, 5(2), 73–91"
+      doi: "10.57019/jmv.1664054"
+
+    - authors: "Karaarslan E., Akdik B."
+      title: "Toward Reliable Disaster Data Sharing With Blockchain and Zero-Knowledge Proofs"
+      venue: "IEEE Computer, 58(8), 30–40"
+      doi: "10.1109/MC.2025.3561929"
+
+    - authors: "Duygu R., Karaarslan E."
+      title: "Towards a Barrier-free Virtual World and Metaverse: Fairverse"
+      venue: "Turkish Journal of Engineering, 9(4), 811–822"
+      doi: "10.31127/tuje.1752298"
+
+    - authors: "Silenzi M., Çabuk U. C., Aydin Ö., Karaarslan E."
+      title: "Towards deciphering the crypto-shopper: an analysis on knowledge and preferences of consumers using cryptocurrencies for purchases"
+      venue: "Serbian Journal of Management, 20(2), 429–453"
+
+
+- year: 2024
+  list:
+    - authors: "Karaarslan E., Özkan A., Dak C., Korkmaz U."
+      title: "Towards Decentralized Resource Management For Disasters: NGO-RMSD"
+      venue: "Facta Universitatis, Series: Electronics and Energetics, 37(1), 135–147"
+      doi: "10.5281/zenodo.13755003"
+
+
+- year: 2023
+  list:
+    - authors: "Aydin Ö., Karaarslan E."
+      title: "Is ChatGPT Leading Generative AI? What is Beyond Expectations?"
+      venue: "Academic Platform Journal of Engineering and Smart Systems, 11(3), 118–134"
+      doi: "10.21541/apjess.1293702"
+
+
+- year: 2022
+  list:
+    - authors: "Uslular G., Kıyıkçı F., Karaarslan E., Gençalioğlu Kuşcu G."
+      title: "Application of machine-learning algorithms for tephrochronology: a case study of Plio-Quaternary volcanic fields in the South Aegean Active Volcanic Arc"
+      venue: "Earth Science Informatics"
+      doi: "10.1007/s12145-022-00797-5"
+
+    - authors: "Karaarslan E., Birim M., Ari H. E."
+      title: "Forming a Decentralized Research Network: DS4H"
+      venue: "Turkish Journal of Electrical Engineering & Computer Sciences, 30(2), 436–450"
+      doi: "10.3906/ELK-2105-167"
+
+    - authors: "Ceyhan M., Karaarslan E."
+      title: "Measuring The Robustness of AI Models Against Adversarial Attacks: Thyroid Ultrasound Images Case Study"
+      venue: "Journal of Emerging Computer Technologies, 2(2), 42–47"
+
+
+- year: 2021
+  list:
+    - authors: "Dogan Ö., Sahin O., Karaarslan E."
+      title: "Digital Twin Based Disaster Management System Proposal: DT-DMS"
+      venue: "Journal of Emerging Computer Technologies (JECT), 1(2), 25–30"
+      url: "https://izlik.org/JA86XW32WL"
+
+    - authors: "Birim M., Ari H. E., Karaarslan E."
+      title: "GoHammer Blockchain Performance Test Tool"
+      venue: "Journal of Emerging Computer Technologies, 1(2), 31–33"
+      url: "http://www.scopus.com/inward/record.url?eid=2-s2.0-85107822568&partnerID=MN8TOARS"
