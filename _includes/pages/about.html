@@ -49,16 +49,25 @@
       <ol class="timeline">
         {%- if L == "tr" %}
         <li><span class="year">2021</span><div><strong>MSKÜ Metaverse Araştırma Grubu</strong><p>Laboratuvar, çalışmalarına Metaverse Araştırma Grubu / Laboratuvarı adıyla başladı.</p></div></li>
+        <li><span class="year">2022</span><div><strong>Ulusal patent tescili</strong><p>Mahremiyet korumalı blokzincir tabanlı akıllı ölçüm ve veri kayıt sistemi.</p></div></li>
         <li><span class="year">2023</span><div><strong>TEKNOFEST Türkiye birinciliği</strong><p>LunaJo projesi TÜBİTAK 2242 yarışmasında birinci oldu.</p></div></li>
         <li><span class="year">DTCS</span><div><strong>Dijital Teknolojiler ve Siber Güvenlik Laboratuvarı</strong><p>Kapsamını genişleten laboratuvar bugünkü adını aldı.</p></div></li>
         <li><span class="year">2025</span><div><strong>İki TEKNOFEST finali</strong><p>Uydu güvenliği ve havacılıkta yapay zekâ projeleriyle Türkiye finalleri.</p></div></li>
+        <li><span class="year">2026</span><div><strong>IAC 2026'da iki bildiri</strong><p>Uluslararası Astronotik Kongresi'nde uydu sürüleri ve yer istasyonlarının güvenliği üzerine iki bildiri.</p></div></li>
         {%- else %}
         <li><span class="year">2021</span><div><strong>MSKU Metaverse Research Group</strong><p>The lab began its work as the Metaverse Research Group / Lab.</p></div></li>
+        <li><span class="year">2022</span><div><strong>National patent granted</strong><p>A privacy-preserving, blockchain-based smart metering and data recording system.</p></div></li>
         <li><span class="year">2023</span><div><strong>First place at TEKNOFEST</strong><p>The LunaJo project won the TÜBİTAK 2242 competition.</p></div></li>
         <li><span class="year">DTCS</span><div><strong>Digital Technologies and Cyber Security Lab</strong><p>With a wider scope, the lab took its current name.</p></div></li>
         <li><span class="year">2025</span><div><strong>Two TEKNOFEST finals</strong><p>National finals with projects on satellite security and AI in aviation.</p></div></li>
+        <li><span class="year">2026</span><div><strong>Two papers at IAC 2026</strong><p>Two papers at the International Astronautical Congress, on the security of satellite swarms and of ground stations.</p></div></li>
         {%- endif %}
       </ol>
+      <p class="more">
+        {%- for n in site.data.nav -%}
+          {%- if n.ref == "achievements" %}<a href="{{ n[L] | relative_url }}">{% if L == "tr" %}Tüm başarılar{% else %}All achievements{% endif %} →</a>{% endif -%}
+        {%- endfor -%}
+      </p>
     </aside>
   </div>
 </section>

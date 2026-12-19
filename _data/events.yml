@@ -17,11 +17,11 @@
     - when: { tr: "2026", en: "2026" }
       type: { tr: "Kongre", en: "Congress" }
       title:
-        tr: "ZKSWARM çalışması IAC 2026'da sunuldu"
-        en: "ZKSWARM presented at IAC 2026"
+        tr: "IAC 2026'da iki bildiri sunduk"
+        en: "Two papers presented at IAC 2026"
       text:
-        tr: "Uydu sürülerinin güvenliği üzerine çalışmamız Uluslararası Astronotik Kongresi'nde (IAC 2026) sunuldu."
-        en: "Our work on satellite swarm security was presented at the International Astronautical Congress (IAC 2026)."
+        tr: "Uluslararası Astronotik Kongresi'nde (IAC 2026) iki bildiriyle yer aldık: uydu sürüleri için zkSwarm protokolü ve uydu yer istasyonları için siber güvenlik risk değerlendirmesi."
+        en: "We presented two papers at the International Astronautical Congress (IAC 2026): the zkSwarm protocol for satellite swarms and a cyber security risk assessment for satellite ground stations."
 
 - year: 2025
   list:
