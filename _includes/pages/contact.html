@@ -70,3 +70,23 @@
     </div>
   </div>
 </section>
+
+{%- if site.data.research.collaboration %}
+<section class="band" id="is-birligi">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}İş birliği alanları{% else %}Collaboration areas{% endif %}</p>
+    <div class="grid three">
+      {%- for c in site.data.research.collaboration %}
+      <article class="card">
+        <h3>{{ c.title[L] }}</h3>
+        <ul class="plist">
+          {%- for item in c.list %}
+          <li>{{ item[L] }}</li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}

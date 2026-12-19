@@ -1,6 +1,6 @@
 {%- assign L = page.lang | default: "tr" -%}
 {%- comment -%}
-  assets/gallery klasöründeki bütün dosyalar, dosya adına göre sıralanıp gösterilir.
+  assets/galery klasöründeki bütün dosyalar, dosya adına göre sıralanıp gösterilir.
   Alt yazılar (isteğe bağlı) _data/gallery.yml dosyasından okunur.
 {%- endcomment -%}
 {%- assign pics = site.static_files | where: "gallery", true | sort: "path" -%}

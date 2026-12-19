@@ -227,3 +227,10 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .shot img { transition: none; }
 }
+
+/* ---------- Proje ve iş birliği listeleri ---------- */
+.plist { margin: .7rem 0 0; padding-left: 1.1rem; color: var(--muted); font-size: .95rem; }
+.plist li { margin-bottom: .45rem; }
+.plist li:last-child { margin-bottom: 0; }
+.plist li::marker { color: var(--accent); }
+.plist .year { white-space: nowrap; }

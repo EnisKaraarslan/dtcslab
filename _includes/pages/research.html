@@ -47,3 +47,40 @@
     </p>
   </div>
 </section>
+
+{%- if site.data.research.projects %}
+<section class="band" id="projeler">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Projeler{% else %}Projects{% endif %}</p>
+    <div class="grid two">
+      {%- for g in site.data.research.projects %}
+      <article class="card">
+        <h3>{{ g.title[L] }}</h3>
+        <ul class="plist">
+          {%- for p in g.list %}
+          <li>{{ p.title[L] }}{% if p.period %} <span class="year">{{ p.period }}</span>{% endif %}</li>
+          {%- endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if site.data.research.infrastructure %}
+<section class="band alt" id="altyapi">
+  <div class="wrap split top">
+    <div>
+      <p class="kicker">{% if L == "tr" %}Altyapı{% else %}Infrastructure{% endif %}</p>
+      <h2>{% if L == "tr" %}Laboratuvar olanakları{% else %}Lab facilities{% endif %}</h2>
+      <p>{{ site.data.research.infrastructure.note[L] }}</p>
+    </div>
+    <ul class="groups">
+      {%- for i in site.data.research.infrastructure.list %}
+      <li><strong>{{ i.title[L] }}</strong><span>{{ i.text[L] }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}

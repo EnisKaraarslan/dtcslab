@@ -8,7 +8,7 @@
 #       title: { tr: "Etkinlik adı", en: "Event title" }
 #       text:  { tr: "Kısa açıklama", en: "Short description" }
 #       place: { tr: "Yer", en: "Venue" }
-#       image: "img/etkinlik-foto.jpg"   # assets/ içindeki yol (isteğe bağlı)
+#       image: "galery/dosya-adi.jpg"    # assets/ içindeki yol (isteğe bağlı)
 #       link: "https://..."              # duyuru / haber bağlantısı (isteğe bağlı)
 # ---------------------------------------------------------------
 
@@ -34,6 +34,7 @@
         tr: "Güvenli Uydu Haberleşmesi ve Havacılıkta Yapay Zekâ yarışmalarında iki ekibimiz üniversitemizi finalde temsil etti."
         en: "Two teams represented our university in the finals of the Secure Satellite Communication and AI in Aviation competitions."
       place: { tr: "İstanbul", en: "Istanbul" }
+      image: "galery/2025-MSKUDTCSLAB02.jpg"
 
     - when: { tr: "Ağustos 2025", en: "August 2025" }
       type: { tr: "Çalışma toplantısı", en: "Working session" }
@@ -44,7 +45,7 @@
         tr: "Finalist ekiplerimiz yarışma öncesinde çalışmalarını laboratuvarda sundu ve birlikte değerlendirdik."
         en: "Our finalist teams presented and reviewed their work in the lab ahead of the competition."
       place: { tr: "DTCS Lab, ALM", en: "DTCS Lab, ALM" }
-      image: "gallery/MSKUDTCSLAB02.jpg"
+      image: "galery/2025-MSKUDTCSLAB002.jpeg"
 
 - year: 2024
   list:

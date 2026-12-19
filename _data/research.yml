@@ -2,20 +2,20 @@
 
 areas:
   - tag: "01"
-    title: { tr: "Siber Güvenlik ve Blokzincir", en: "Cyber Security and Blockchain" }
+    title: { tr: "Siber Güvenlik ve Merkeziyetsiz Sistemler", en: "Cyber Security and Decentralised Systems" }
     text:
-      tr: "Bilgi güvenliği, dijital kimlik doğrulama, blokzincir teknolojileri ve güvenlik çözümleri."
-      en: "Information security, digital identity verification, blockchain technologies and security solutions."
+      tr: "Yapay zekâ ajanlarının güvenliği ve merkeziyetsiz kimliği, sıfır bilgi ispatları, post-kuantum geçiş, blokzincir, web ve ağ güvenliği."
+      en: "Security and decentralised identity of AI agents, zero-knowledge proofs, post-quantum migration, blockchain, web and network security."
   - tag: "02"
-    title: { tr: "Yapay Zekâ ve YZ Güvenliği", en: "Artificial Intelligence and AI Security" }
+    title: { tr: "Yapay Zekâ ve Sağlık Bilişimi", en: "Artificial Intelligence and Health Informatics" }
     text:
-      tr: "Modern YZ Teknolojileri, derin öğrenme uygulamaları, YZ Güvenliği."
-      en: "Modern AI Technologies, deep learning applications and AI Security."
+      tr: "Acil tıpta açıklanabilir yapay zekâ tabanlı klinik karar destek ve risk skorları, büyük dil modellerinin klinik kılavuzlara göre değerlendirilmesi; sentetik sağlık verisi, tıbbi görüntülerde yapay zekâ modellerinin saldırılara dayanıklılığı, sağlık verisinde mahremiyet."
+      en: "Explainable AI-based clinical decision support and risk scores in emergency medicine, evaluation of large language models against clinical guidelines; synthetic health data, robustness of AI models on medical images, and privacy of health data."
   - tag: "03"
-    title: { tr: "Dijital Teknolojiler ve Metaverse", en: "Digital Technologies and the Metaverse" }
+    title: { tr: "Dijital Teknolojilerin Toplumsal ve Kültürel Boyutu", en: "Social and Cultural Dimensions of Digital Technologies" }
     text:
-      tr: "Sanal ortam teknolojileri ve bu ortamların psikoloji, ekonomi ve hukuk gibi alanlardaki disiplinlerarası etkileri."
-      en: "Virtual environment technologies and their interdisciplinary impact on psychology, economics and law."
+      tr: "Metaverse ve sürükleyici teknolojiler, turizmde dijitalleşme, blokzincir ve oyunlaştırma, kültürel mirasın dijitalleştirilmesi; bilim kurgu ve yapay zekâ anlatıları üzerinden sorumlu yapay zekâ ve spekülatif tasarım."
+      en: "The metaverse and immersive technologies, digitalisation in tourism, blockchain and gamification, digitisation of cultural heritage; responsible AI through science fiction and AI narratives, and speculative design."
 
 groups:
   - title: { tr: "Yapay Zekâ Ajanları ve Ajan Tabanlı YZ Güvenliği", en: "AI Agent and Agentic AI Security" }
@@ -34,3 +34,96 @@ groups:
     text:
       tr: "Teknolojinin olası geleceklerini spekülatif tasarım yöntemleriyle tartışmak."
       en: "Exploring possible technological futures through speculative design."
+
+# ---------------------------------------------------------------
+# PROJELER (Araştırma sayfası). Yeni proje: ilgili grubun "list"
+# bölümüne bir satır ekleyin. "period" isteğe bağlıdır.
+# ---------------------------------------------------------------
+projects:
+  - title: { tr: "TÜBİTAK araştırma ve sanayi projeleri", en: "TÜBİTAK research and industry projects" }
+    list:
+      - title:
+          tr: "TÜBİTAK 1001 (araştırmacı): Cumhuriyetin Yüzüncü Yılında Türkiye'de Kültürel Mirasın Korunması: Afetlere Direnç ve Perspektif Arayışları"
+          en: "TÜBİTAK 1001 (researcher): Protecting Cultural Heritage in Türkiye in the Centenary of the Republic: Disaster Resilience and New Perspectives"
+        period: "2024–2026"
+      - title:
+          tr: "TEYDEB (danışman): I-DELTA, birlikte çalışabilir dağıtık defter / blokzincir teknoloji altyapısı ve uygulamaları"
+          en: "TEYDEB (advisor): I-DELTA, interoperable distributed ledger / blockchain infrastructure and applications"
+        period: "2020–2022"
+      - title:
+          tr: "TEYDEB (danışman): Meyvelerin dalından tüketiciye kadar blokzincir teknolojisiyle izlenebilirliği"
+          en: "TEYDEB (advisor): Blockchain-based traceability of fruit from branch to consumer"
+        period: "2021–2023"
+      - title:
+          tr: "TEYDEB (danışman): Endüstriyel uç nokta ekipmanları için akıllı LoRaWAN kablosuz modül yazılım ve donanım geliştirme platformu"
+          en: "TEYDEB (advisor): Smart LoRaWAN wireless module software and hardware platform for industrial end-point equipment"
+        period: "2023–2024"
+      - title:
+          tr: "TEYDEB (danışman): Blokzinciri üzerinde MPC ile finans sektöründe veri paylaşımında güven ve gizlilik"
+          en: "TEYDEB (advisor): Trust and privacy in financial data sharing with MPC on blockchain"
+
+  - title: { tr: "TÜBİTAK 2209-A/B öğrenci projeleri", en: "TÜBİTAK 2209-A/B student projects" }
+    list:
+      - title: { tr: "ZKSWARM: uydu sürüleri güvenliği", en: "ZKSWARM: security of satellite swarms" }
+      - title: { tr: "Oto-Konsensüs Katılım Blokzinciri Oy Sistemi", en: "Auto-Consensus Participation Blockchain Voting System" }
+        period: "2024–2025"
+      - title: { tr: "Fiziksel Engelli Bireyler için Erişilebilir Metaverse", en: "An Accessible Metaverse for People with Physical Disabilities" }
+        period: "2022"
+      - title: { tr: "Stratonikeia Antik Kenti Haritasının QR Kodlu Sesli Rehber ile Oyunlaştırılmış Dijital Ziyaret Deneyimi Tasarımı", en: "A Gamified Digital Visit Experience for the Ancient City of Stratonikeia with a QR-Coded Audio Guide Map" }
+      - title: { tr: "Unity: Dağıtık ve Merkeziyetsiz İşlem Gücü Paylaşım Platformu", en: "Unity: A Distributed and Decentralised Computing Power Sharing Platform" }
+      - title: { tr: "zk-DEPO: Mahremiyet Odaklı Dağıtık ve Merkeziyetsiz Depo Yönetim Sistemi", en: "zk-DEPO: A Privacy-Focused Distributed and Decentralised Warehouse Management System" }
+      - title: { tr: "AcilNet: Acil Durumlarda Kesintisiz İletişim Ağı", en: "AcilNet: An Uninterrupted Communication Network for Emergencies" }
+      - title: { tr: "Sürü Robotiği Sistemlerinde Gizlilik: Sıfır Bilgi İspatı ile Güvenli Üyelik Doğrulaması ve Anonim Oylama", en: "Privacy in Swarm Robotics: Secure Membership Verification and Anonymous Voting with Zero-Knowledge Proofs" }
+      - title: { tr: "YAŞAT: Sanal Gerçeklik Tabanlı Deprem Eğitim ve Simülasyon Sistemi", en: "YAŞAT: A Virtual Reality-Based Earthquake Training and Simulation System" }
+
+  - title: { tr: "COST Aksiyonları (AB)", en: "COST Actions (EU)" }
+    list:
+      - title: { tr: "CA23158 ARTinRARE: Artistic Intelligence", en: "CA23158 ARTinRARE: Artistic Intelligence" }
+        period: "2024–2028"
+      - title: { tr: "CA23117 CIRCUL'ARTs: kentsel sürdürülebilirlik için eleştirel pedagojiler ve kapsayıcı sanat", en: "CA23117 CIRCUL'ARTs: critical pedagogies and inclusive art forms for urban sustainability" }
+        period: "2024–2028"
+      - title: { tr: "CA23140 ESENBURN: yanık hastaları için ileri tedavi ürünleri", en: "CA23140 ESENBURN: advanced therapy medicinal products for burn patients" }
+        period: "2024–2028"
+      - title: { tr: "CA21122 PROGRAMMING: geriatrik tıbbın geliştirilmesi", en: "CA21122 PROGRAMMING: promoting geriatric medicine" }
+        period: "2022–2026"
+
+# ---------------------------------------------------------------
+# ALTYAPI (Araştırma sayfası)
+# ---------------------------------------------------------------
+infrastructure:
+  list:
+    - title: { tr: "İş istasyonları", en: "Workstations" }
+      text: { tr: "1 GPU sunucu ve 2 iş istasyonu.", en: "One GPU server and two workstations." }
+    - title: { tr: "Sanal gerçeklik gözlükleri", en: "Virtual reality headsets" }
+      text: { tr: "3 adet; laboratuvar ortamında kullanılır.", en: "Three headsets, used on site in the lab." }
+    - title: { tr: "Yalıtılmış deney ağı", en: "Isolated test network" }
+      text: { tr: "Güvenlik deneyleri için ayrılmış ağ altyapısı.", en: "A network set aside for security experiments." }
+  note:
+    tr: "Altyapı, ortak projeler kapsamında dış kullanıma kısmen açıktır. Sanal gerçeklik gözlükleri laboratuvarda kullanılır; GPU sunucuya üniversite VPN erişimiyle uzaktan da ulaşılabilir."
+    en: "The infrastructure is partly open to external use within joint projects. The VR headsets are used in the lab; the GPU server can also be reached remotely through the university VPN."
+
+# ---------------------------------------------------------------
+# İŞ BİRLİĞİ ALANLARI (İletişim sayfası)
+# ---------------------------------------------------------------
+collaboration:
+  - title: { tr: "Yürütücü olabileceğimiz alanlar", en: "Areas we can lead" }
+    list:
+      - { tr: "Yapay zekâ ajanlarının güvenliği, kimliği ve yetkilendirilmesi", en: "Security, identity and authorisation of AI agents" }
+      - { tr: "İHA ve uydu sürülerinde güvenli, post-kuantum döneme dayanıklı iletişim", en: "Secure, post-quantum-resilient communication for UAV and satellite swarms" }
+      - { tr: "Sıfır bilgi ispatlarıyla mahremiyet koruyan veri paylaşımı; blokzincir uygulamaları", en: "Privacy-preserving data sharing with zero-knowledge proofs; blockchain applications" }
+      - { tr: "Metaverse ve sürükleyici teknolojiler", en: "The metaverse and immersive technologies" }
+  - title: { tr: "Paydaş olarak katılmak istediğimiz alanlar", en: "Areas we would join as a partner" }
+    list:
+      - { tr: "Acil tıp ve sağlıkta yapay zekâ: klinik karar destek, sentetik veri, yapay zekâ güvenliği", en: "AI in emergency medicine and health: clinical decision support, synthetic data, AI security" }
+      - { tr: "Turizmde dijitalleşme ve kültürel mirasın dijitalleştirilmesi", en: "Digitalisation in tourism and digitisation of cultural heritage" }
+      - { tr: "Afet yönetiminde güvenilir veri paylaşımı", en: "Trustworthy data sharing in disaster management" }
+      - { tr: "Endüstride kestirimci bakım ve dijital ikiz", en: "Predictive maintenance and digital twins in industry" }
+      - { tr: "Jeopolitik ve siber güvenlik; sorumlu yapay zekâ (sosyal ve beşerî bilimlerle)", en: "Geopolitics and cyber security; responsible AI (with the social sciences and humanities)" }
+  - title: { tr: "Önerdiğimiz ortak proje konuları", en: "Joint project topics we propose" }
+    list:
+      - { tr: "Bölge üniversiteleri için ortak yapay zekâ ajanı güvenliği test ortamı", en: "A shared AI agent security testbed for universities in the region" }
+      - { tr: "Sürü sistemlerinde güvenli haberleşme için ortak saha denemeleri", en: "Joint field trials for secure communication in swarm systems" }
+      - { tr: "Bölge acil servisleriyle çok merkezli, açıklanabilir yapay zekâ tabanlı klinik karar destek ve mahremiyet koruyan sentetik veri", en: "Multi-centre explainable AI clinical decision support and privacy-preserving synthetic data with emergency departments in the region" }
+      - { tr: "Ege'deki antik kentler için kültürel mirasın dijital ikizi ve artırılmış gerçeklik uygulamaları", en: "Digital twins of cultural heritage and augmented reality for ancient cities of the Aegean" }
+      - { tr: "Afet ve acil durum verilerinin kurumlar arasında mahremiyet korunarak paylaşımı", en: "Privacy-preserving sharing of disaster and emergency data between institutions" }
+      - { tr: "Turizmde yapay zekâ ve otomasyon: PMS sistemleri", en: "AI and automation in tourism: property management systems (PMS)" }

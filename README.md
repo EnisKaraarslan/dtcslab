@@ -26,9 +26,9 @@ Siteyi kişisel sitenizin deposunda bir alt klasör olarak değil, ayrı depo ol
 | Başarı / ödül | `_data/achievements.yml` |
 | Etkinlik (yıllara göre) | `_data/events.yml` |
 | Sunum | `_data/talks.yml` + dosya `assets/presentations/` |
-| Galeri fotoğrafı | dosyayı `assets/gallery/` klasörüne atın |
+| Galeri fotoğrafı | dosyayı `assets/galery/` klasörüne atın |
 | Galeri alt yazısı (isteğe bağlı) | `_data/gallery.yml` |
-| Araştırma alanı / çalışma grubu | `_data/research.yml` |
+| Araştırma alanı, çalışma grubu, proje, altyapı, iş birliği alanı | `_data/research.yml` |
 | Menü | `_data/nav.yml` |
 | E-posta, LinkedIn, GitHub bağlantısı | `_config.yml` |
 | Sayfalardaki sabit metinler | `_includes/pages/*.html` |
@@ -39,7 +39,7 @@ Her veri dosyasının başında, kopyalayıp doldurabileceğiniz bir örnek blok
 
 ### Galeri
 
-`assets/gallery/` klasörüne koyduğunuz bütün fotoğraflar **dosya adına göre sıralanıp**
+`assets/galery/` klasörüne koyduğunuz bütün fotoğraflar **dosya adına göre sıralanıp**
 otomatik gösterilir; başka bir yere yazmanız gerekmez. Sırayı siz belirlemek isterseniz
 adları numaralandırın (`01-...jpg`, `02-...jpg`). İlk üç fotoğraf ana sayfada da görünür.
 

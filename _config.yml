@@ -13,10 +13,11 @@ github: ""                 # örn. "https://github.com/..." (boşsa gösterilmez
 alm_url: "https://alm.mu.edu.tr/tr/tematik-alan-laboratuvar-listesi-8673"
 map_url: "https://harita.mu.edu.tr"
 
-# assets/gallery klasörüne atılan her dosya otomatik olarak galeriye girer
+# assets/galery klasörüne atılan her dosya otomatik olarak galeriye girer
+# (klasörün adı depoda "galery"; adını değiştirirseniz aşağıdaki path satırını da değiştirin)
 defaults:
   - scope:
-      path: "assets/gallery"
+      path: "assets/galery"
     values:
       gallery: true
 
