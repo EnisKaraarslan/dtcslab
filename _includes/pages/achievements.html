@@ -24,6 +24,9 @@
         <h3>{{ a.contest[L] }}</h3>
         {%- if a.project %}<p class="project">{{ a.project[L] }}</p>{% endif %}
         {%- if a.text %}<p>{{ a.text[L] }}</p>{% endif %}
+        {%- if a.image and a.image != "" %}
+        <a class="shot inline" href="{{ '/assets/' | append: a.image | relative_url }}" data-caption="{{ a.contest[L] }}"><img src="{{ '/assets/' | append: a.image | relative_url }}" alt="{{ a.contest[L] }}" loading="lazy"></a>
+        {%- endif %}
         <p class="links">
           {%- if a.team and a.team != "" %}<span class="team">{% if L == "tr" %}Ekip{% else %}Team{% endif %}: {{ a.team }}</span>{% endif %}
           {%- if a.link and a.link != "" %}<a href="{{ a.link }}" rel="noopener">{% if L == "tr" %}Haber{% else %}News{% endif %} →</a>{% endif %}

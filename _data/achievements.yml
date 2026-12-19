@@ -9,11 +9,24 @@
 #       project: { tr: "Proje adı", en: "Project name" }
 #       text:    { tr: "Kısa açıklama", en: "Short description" }
 #       team: "Ad Soyad, Ad Soyad"
+#       image: "achievements/dosya.jpg" # assets/ içindeki yol; belge / fotoğraf (isteğe bağlı)
 #       link: "https://..."             # haber bağlantısı (isteğe bağlı)
 # ---------------------------------------------------------------
 
 - year: 2025
   list:
+    - result: { tr: "Konu Birincisi", en: "Topic Winner" }
+      highlight: true
+      contest:
+        tr: "SAYZEK Akademik Tez Programı (ATP) 2024–2025"
+        en: "SAYZEK Academic Thesis Programme (ATP) 2024–2025"
+      text:
+        tr: "Savunma Sanayii Başkanlığı ve Yükseköğretim Kurulu iş birliğiyle yürütülen programda tez çalışmasıyla konu birincisi olarak poster sunumu hakkı kazandı; posterini 10 Temmuz 2025'te ASELSAN Gölbaşı Yerleşkesi'ndeki “Tezden Teknolojiye” final buluşmasında sundu."
+        en: "In the programme run jointly by the Presidency of Defence Industries and the Council of Higher Education, his thesis work ranked first in its topic and earned a poster presentation, given at the “From Thesis to Technology” final meeting at the ASELSAN Gölbaşı campus on 10 July 2025."
+      team: "Ahmet Yusuf Alan"
+      image: "achievements/2025-AhmetYusufAlan-SAYZEK-ATP.jpg"
+      link: "https://sayzek.org.tr/haberler/sayzek-atp-2024-2025-tezden-teknolojiye-final-bulusmasi-gerceklestirildi"
+
     - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
       contest:
         tr: "TEKNOFEST 2025 · Güvenli Uydu Haberleşmesi Yarışması"
@@ -47,17 +60,6 @@
         en: "A project detecting landmarks in satellite imagery for position tracking, in the datathon organised by the Defence Industry AI Talent Cluster (SAYZEK)."
       team: "Ahmet Yusuf Alan"
       link: "https://mu.edu.tr"
-
-    - result: { tr: "Konu Birincisi", en: "Topic Winner" }
-      highlight: true
-      contest:
-        tr: "SAYZEK Akademik Tez Programı (ATP) 2024–2025"
-        en: "SAYZEK Academic Thesis Programme (ATP) 2024–2025"
-      text:
-        tr: "Savunma Sanayii Başkanlığı ve Yükseköğretim Kurulu iş birliğiyle yürütülen programda tez çalışmasıyla konu birincisi olarak poster sunumu hakkı kazandı; posterini 10 Temmuz 2025'te ASELSAN Gölbaşı Yerleşkesi'ndeki “Tezden Teknolojiye” final buluşmasında sundu."
-        en: "In the programme run jointly by the Presidency of Defence Industries and the Council of Higher Education, his thesis work ranked first in its topic and earned a poster presentation, given at the “From Thesis to Technology” final meeting at the ASELSAN Gölbaşı campus on 10 July 2025."
-      team: "Ahmet Yusuf Alan"
-      link: "https://sayzek.org.tr/haberler/sayzek-atp-2024-2025-tezden-teknolojiye-final-bulusmasi-gerceklestirildi"
 
     - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
       contest:
