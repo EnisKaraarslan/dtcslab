@@ -21,7 +21,7 @@
   en: /en/people/
   menu: true
 - ref: alumni
-  label: { tr: "Eski Üyeler", en: "Alumni" }
+  label: { tr: "Eski Öğrenciler", en: "Alumni" }
   tr: /eski-uyeler/
   en: /en/alumni/
   menu: false

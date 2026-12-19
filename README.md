@@ -21,7 +21,7 @@ Siteyi kişisel sitenizin deposunda bir alt klasör olarak değil, ayrı depo ol
 | Ne eklemek istiyorum? | Düzenlenecek yer |
 |---|---|
 | Ekip üyesi (hoca / öğrenci) | `_data/people.yml` |
-| Eski üye / mezun | `_data/alumni.yml` |
+| Eski öğrenci / mezun | `_data/alumni.yml` |
 | Seçilmiş yayın | `_data/publications.yml` |
 | Başarı / ödül | `_data/achievements.yml` |
 | Etkinlik (yıllara göre) | `_data/events.yml` |

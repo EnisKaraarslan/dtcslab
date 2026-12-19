@@ -34,7 +34,7 @@
       text:
         tr: "Uçan otonom araçların kamera görüntülerinden insan ve taşıt tespiti ile çarpışma önleme; GPS devre dışı kaldığında yalnızca görsel veriyle konum kestirimi."
         en: "Detecting people and vehicles from the cameras of autonomous aerial vehicles to avoid collisions, and estimating position from visual data alone when GPS is unavailable."
-      team: "Ahmet Alan, Ulaş Mert Toy"
+      team: "Ahmet Yusuf Alan, Ulaş Mert Toy"
       link: "https://mu.edu.tr"
 
 - year: 2024
@@ -45,13 +45,17 @@
       text:
         tr: "Savunma Sanayii Yapay Zekâ Yetenek Kümelenmesi'nin (SAYZEK) düzenlediği yarışmada, uydu görüntülerinde konum takibi için sabit noktaları tespit eden proje."
         en: "A project detecting landmarks in satellite imagery for position tracking, in the datathon organised by the Defence Industry AI Talent Cluster (SAYZEK)."
-      team: "Ahmet Alan"
+      team: "Ahmet Yusuf Alan"
       link: "https://mu.edu.tr"
 
     - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
       contest:
-        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
-        en: "TÜBİTAK 2242 University Students Research Project Competition"
+        tr: "TEKNOFEST · TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması — Bilgi ve İletişim Teknolojileri"
+        en: "TEKNOFEST · TÜBİTAK 2242 University Students Research Project Competition — Information and Communication Technologies"
+      project:
+        tr: "DepoZinciri — Blokzincir Tabanlı Doğal Afet ve Depo Yönetim Sistemi"
+        en: "DepoZinciri — A Blockchain-Based Natural Disaster and Warehouse Management System"
+      team: "Fatih Emre Yıldız, Halim Ceylan, İrem Alaiye"
 
 - year: 2023
   list:
@@ -69,6 +73,15 @@
       team: "Ömer Furkan Berber, Ahmet Davut Atlı, İbrahim Eser"
       link: "https://mu.edu.tr"
 
+    - result: { tr: "Türkiye Finalisti", en: "National Finalist" }
+      contest:
+        tr: "TEKNOFEST · TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması — Sosyal Yenilik ve Girişimcilik"
+        en: "TEKNOFEST · TÜBİTAK 2242 University Students Research Project Competition — Social Innovation and Entrepreneurship"
+      project:
+        tr: "Fiziksel Engelliler için Erişilebilir Metaverse"
+        en: "An Accessible Metaverse for People with Physical Disabilities"
+      team: "Reyhan Duygu, Hakkıcan Bülüç"
+
 - year: 2022
   list:
     - result: { tr: "Ulusal Tescilli Patent", en: "National Registered Patent" }
@@ -84,21 +97,30 @@
       contest:
         tr: "TEKNOFEST · Engelsiz Yaşam Teknolojileri Yarışması"
         en: "TEKNOFEST · Barrier-Free Living Technologies Competition"
+      project: { tr: "Engelsiz Metaverse", en: "Barrier-Free Metaverse" }
+      text:
+        tr: "Finaller Trabzon'da yapıldı."
+        en: "The finals were held in Trabzon."
+      team: "Reyhan Duygu, Hakkıcan Bülüç, Enes Atalay"
 
     - result: { tr: "Türkiye Finalisti (3 Proje)", en: "National Finalist (3 Projects)" }
       contest:
-        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
-        en: "TÜBİTAK 2242 University Students Research Project Competition"
+        tr: "TEKNOFEST · TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
+        en: "TEKNOFEST · TÜBİTAK 2242 University Students Research Project Competition"
+      text:
+        tr: "Giresun'daki finallerde üç blokzincir projesi yer aldı: BAZAAR-TR (Ahmet Gürbüz); MusiChain — telif haklarını korumak için blokzincir tabanlı müzik pazarı (Mehmet Kubilay Elüstü); AdopPet — evcil hayvan sahiplenmede güvenilirlik için blokzincir tabanlı sistem (Tayyip Özer)."
+        en: "Three blockchain projects reached the finals in Giresun: BAZAAR-TR (Ahmet Gürbüz); MusiChain — a blockchain-based music marketplace to protect copyright (Mehmet Kubilay Elüstü); AdopPet — a blockchain-based system for trustworthy pet adoption (Tayyip Özer)."
 
 - year: 2021
   list:
-    - result: { tr: "Teşvik Ödülü", en: "Incentive Award" }
+    - result: { tr: "Türkiye Dördüncüsü (Teşvik Ödülü)", en: "National Fourth Place (Incentive Award)" }
       contest:
-        tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması"
-        en: "TÜBİTAK 2242 University Students Research Project Competition"
+        tr: "TEKNOFEST · TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması — Bilgi ve İletişim Teknolojileri"
+        en: "TEKNOFEST · TÜBİTAK 2242 University Students Research Project Competition — Information and Communication Technologies"
       project:
         tr: "ETAI — Elektrik Enerjisi Piyasaları için Yapay Zekâ ile Üretim, Talep ve Fiyat Bilgisi Tahminleme Platformu"
         en: "ETAI — AI-Based Generation, Demand and Price Forecasting Platform for Electricity Markets"
+      team: "Fatih Kıyıkçı"
 
 - year: 2020
   list:
@@ -110,6 +132,7 @@
       project:
         tr: "STK-AKYS — Sivil Toplum Kuruluşları Afet Kaynak Yönetim Sistemi"
         en: "STK-AKYS — Non-Governmental Organisations Disaster Resource Management System"
+      team: "Arzu Özkan, Cemal Dak, Umutcan Korkmaz"
 
 - year: 2019
   list:
@@ -121,3 +144,4 @@
       project:
         tr: "Elektrik Dağıtım Sistemlerinde Blokzinciri Tabanlı Mahremiyet Çözümü"
         en: "Blockchain-Based Privacy Solution in Electricity Distribution Systems"
+      team: "Ahmet Önder Gür, Şafak Öksüzer"

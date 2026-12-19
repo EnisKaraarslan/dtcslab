@@ -1,6 +1,6 @@
 # ---------------------------------------------------------------
-# ESKİ ÜYELER / MEZUNLAR
-# Aşağıdaki örnek bloğun başındaki "#" işaretlerini kaldırıp doldurun.
+# ESKİ ÖĞRENCİLER / MEZUNLAR
+# Yeni kişi eklemek için aşağıdaki örneğe göre bir blok ekleyin.
 # Zorunlu alan yalnızca "name". Liste, dosyadaki sırayla gösterilir.
 #
 # - name: "Ad Soyad"
@@ -13,3 +13,57 @@
 # - name: "İkinci Kişi"
 #   years: "2023–2025"
 # ---------------------------------------------------------------
+
+- name: "Ahmet Yusuf Alan"
+  role: { tr: "Lisans", en: "BSc" }
+  work:
+    tr: "SAYZEK Datathon Türkiye birincisi (2024) · TEKNOFEST 2025 Havacılıkta Yapay Zekâ finalisti"
+    en: "National winner, SAYZEK Datathon (2024) · finalist, TEKNOFEST 2025 AI in Aviation"
+
+- name: "Beste Akdik"
+  role: { tr: "Lisans, yüksek lisans", en: "BSc, MSc" }
+
+- name: "Beyza Nur Yıldırım"
+  role: { tr: "Yüksek lisans", en: "MSc" }
+
+- name: "Çağatay Çoban"
+  role: { tr: "Yüksek lisans", en: "MSc" }
+
+- name: "Eda Akalp"
+  role: { tr: "Yüksek lisans", en: "MSc" }
+
+- name: "Enes Atalay"
+  role: { tr: "Lisans", en: "BSc" }
+  work:
+    tr: "Engelsiz Metaverse — TEKNOFEST 2022 finalisti"
+    en: "Barrier-Free Metaverse — TEKNOFEST 2022 finalist"
+
+- name: "Eylül Adıgüzel"
+  role: { tr: "Lisans", en: "BSc" }
+
+- name: "Fatih Kıyıkçı"
+  role: { tr: "Lisans", en: "BSc" }
+  work:
+    tr: "ETAI — TÜBİTAK 2242 Türkiye dördüncüsü (2021)"
+    en: "ETAI — fourth place nationally, TÜBİTAK 2242 (2021)"
+
+- name: "Hakkıcan Bülüç"
+  role: { tr: "Lisans", en: "BSc" }
+  work:
+    tr: "Engelsiz Metaverse — TEKNOFEST 2022 ve TÜBİTAK 2242 2023 finalisti"
+    en: "Barrier-Free Metaverse — finalist at TEKNOFEST 2022 and TÜBİTAK 2242 2023"
+
+- name: "Mehmet Önder"
+  role: { tr: "Lisans", en: "BSc" }
+
+- name: "Ömer Furkan Berber"
+  role: { tr: "Lisans", en: "BSc" }
+  work:
+    tr: "LunaJo — TÜBİTAK 2242 Türkiye birincisi (2023)"
+    en: "LunaJo — national winner, TÜBİTAK 2242 (2023)"
+
+- name: "Reyhan Duygu"
+  role: { tr: "Lisans", en: "BSc" }
+  work:
+    tr: "Engelsiz Metaverse — TEKNOFEST 2022 ve TÜBİTAK 2242 2023 finalisti"
+    en: "Barrier-Free Metaverse — finalist at TEKNOFEST 2022 and TÜBİTAK 2242 2023"
