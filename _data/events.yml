@@ -10,11 +10,63 @@
 #       place: { tr: "Yer", en: "Venue" }
 #       image: "galery/dosya-adi.jpg"    # assets/ içindeki yol (isteğe bağlı)
 #       link: "https://..."              # duyuru / haber bağlantısı (isteğe bağlı)
+#       link_en: "https://..."           # İngilizce sayfada farklı bağlantı gösterilecekse (isteğe bağlı)
 # ---------------------------------------------------------------
 
 - year: 2026
   list:
-    - when: { tr: "2026", en: "2026" }
+    - when: { tr: "3 Aralık 2026", en: "3 December 2026" }
+      type: { tr: "Panel", en: "Panel" }
+      title:
+        tr: "Tıp Bilişimi Kongresi: Otonom Yapay Zekâ Çağında Sağlık"
+        en: "Medical Informatics Congress: Healthcare in the Age of Autonomous AI"
+      text:
+        tr: "Enis Karaarslan, “Veri Güvenliği 5.0: Sağlıkta Siber Tehditler ve Yapay Zekâ” panelinde hekimler ve sağlık bilişimcilerle özerk (otonom) yapay zekâ ajanlarının getirdiği yeni riskleri konuştu."
+        en: "In the panel “Data Security 5.0: Cyber Threats and AI in Healthcare”, Enis Karaarslan discussed the new risks brought by autonomous AI agents with physicians and health informatics professionals."
+      link: "https://lnkd.in/p/e9jWRSEx"
+
+    - when: { tr: "28–31 Ekim 2026", en: "28–31 October 2026" }
+      type: { tr: "Çalıştay", en: "Workshop" }
+      title:
+        tr: "NATO SPS çalıştayı: “AI as Threat Multiplier”"
+        en: "NATO SPS workshop: “AI as Threat Multiplier”"
+      text:
+        tr: "NATO Barış ve Güvenlik için Bilim (SPS) Programı destekli “AI as Threat Multiplier: Security Implications Across Different Domains” çalıştayında Enis Karaarslan, Hibrit Savaş I – Kavramsal Çerçeveler ve Teknik Boyutlar başlıklı 7. panelde “AI-Enhanced Hybrid Threats: A Computer Science Perspective” sunumunu yaptı."
+        en: "At the workshop “AI as Threat Multiplier: Security Implications Across Different Domains”, supported by the NATO Science for Peace and Security (SPS) Programme, Enis Karaarslan gave the talk “AI-Enhanced Hybrid Threats: A Computer Science Perspective” in Panel 7, Hybrid Warfare I – Conceptual Frameworks and Technical Dimensions."
+      link: "https://lnkd.in/p/emRpTZ3N"
+      link_en: "https://lnkd.in/p/dNZUdjRM"
+
+    - when: { tr: "23–24 Ekim 2026", en: "23–24 October 2026" }
+      type: { tr: "Çalıştay", en: "Workshop" }
+      title:
+        tr: "SFAGULF proje çalıştayındayız"
+        en: "Taking part in the SFAGULF project workshop"
+      text:
+        tr: "MSKÜ DTCS Lab olarak SFAGULF projesi çalıştayında aktif olarak yer alıyoruz: Enis Karaarslan, Murat Görkem Kahya."
+        en: "As MSKU DTCS Lab we are actively taking part in the SFAGULF project workshop: Enis Karaarslan, Murat Görkem Kahya."
+      link: "https://lnkd.in/p/euuYASjf"
+
+    - when: { tr: "23–24 Ekim 2026", en: "23–24 October 2026" }
+      type: { tr: "Sunum", en: "Talk" }
+      title:
+        tr: "SFAGULF metodoloji çalıştayı: Stratejik Öngörü Analizinde yapay zekâ"
+        en: "SFAGULF methodology workshop: AI in Strategic Foresight Analysis"
+      text:
+        tr: "NATO Barış ve Güvenlik için Bilim (SPS) Programı destekli SFAGULF projesinin metodoloji çalıştayında Enis Karaarslan; yapay zekânın Stratejik Öngörü Analizi süreçlerindeki yerini, yapay zekâ araçlarını, yapay zekânın nerede değer kattığını ve nerede insan yargısının belirleyici kalması gerektiğini anlattı."
+        en: "At the methodology workshop of the SFAGULF project, supported by the NATO Science for Peace and Security (SPS) Programme, Enis Karaarslan spoke on the place of AI in Strategic Foresight Analysis, the available AI tools, where AI adds value and where human judgement must remain decisive."
+      link: "https://lnkd.in/p/e5gj5QQn"
+
+    - when: { tr: "23–24 Ekim 2026", en: "23–24 October 2026" }
+      type: { tr: "Sunum", en: "Talk" }
+      title:
+        tr: "SFAGULF metodoloji çalıştayı: yerel kurumlarda uygulama"
+        en: "SFAGULF methodology workshop: application in local institutions"
+      text:
+        tr: "Aynı çalıştayda Murat Görkem Kahya, yapay zekânın Stratejik Öngörü Analizi süreçlerinde yerel kurumlarda nasıl uygulanabileceğini anlattı."
+        en: "At the same workshop, Murat Görkem Kahya spoke on how AI can be applied to Strategic Foresight Analysis in local institutions."
+      link: "https://lnkd.in/p/eqrm2x4u"
+
+    - when: { tr: "5–9 Ekim 2026", en: "5–9 October 2026" }
       type: { tr: "Kongre", en: "Congress" }
       title:
         tr: "IAC 2026'da iki bildiri sunduk"
@@ -69,6 +121,18 @@
       text:
         tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışması, Sosyal Yenilik ve Girişimcilik kategorisi."
         en: "TÜBİTAK 2242 University Students Research Project Competition, Social Innovation and Entrepreneurship category."
+
+- year: 2022
+  list:
+    - when: { tr: "2022", en: "2022" }
+      type: { tr: "Seminer", en: "Seminar" }
+      title:
+        tr: "Öğrenci Projelerini Gerçekleştirmek için Öneriler"
+        en: "Advice on Carrying Out Student Projects"
+      text:
+        tr: "Dr. Enis Karaarslan'ın bütün öğrencilere açık semineri."
+        en: "A seminar by Dr. Enis Karaarslan, open to all students."
+      link: "https://bilgisayar.mu.edu.tr/tr/etkinlik/ogrenci-projelerini-gerceklestirmek-icin-oneriler--dr_-enis-karaarslan-11741"
 
 - year: 2021
   list:

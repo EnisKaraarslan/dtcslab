@@ -37,7 +37,8 @@
             {%- endif %}
             <p class="links">
               {%- if e.place %}<span class="team">{{ e.place[L] }}</span>{% endif %}
-              {%- if e.link and e.link != "" %}<a href="{{ e.link }}" rel="noopener">{% if L == "tr" %}Ayrıntı{% else %}Details{% endif %} →</a>{% endif %}
+              {%- if L == "en" and e.link_en %}<a href="{{ e.link_en }}" rel="noopener">Details →</a>
+              {%- elsif e.link and e.link != "" %}<a href="{{ e.link }}" rel="noopener">{% if L == "tr" %}Ayrıntı{% else %}Details{% endif %} →</a>{% endif %}
             </p>
           </div>
         </li>
