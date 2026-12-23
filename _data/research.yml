@@ -34,6 +34,7 @@ groups:
     text:
       tr: "Teknolojinin olası geleceklerini spekülatif tasarım yöntemleriyle tartışmak."
       en: "Exploring possible technological futures through speculative design."
+    url: "https://gozdeersoy.github.io/sdfpstudio-en/"    # çalışma grubunun kendi sayfası (isteğe bağlı)
 
 # ---------------------------------------------------------------
 # PROJELER (Araştırma sayfası). Yeni proje: ilgili grubun "list"
