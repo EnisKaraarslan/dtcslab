@@ -39,3 +39,40 @@
     {%- endif %}
   </div>
 </section>
+
+{%- if site.data.publications and site.data.publications.size > 0 %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": {% if L == "tr" %}"MSKÜ DTCS Lab seçilmiş yayınlar"{% else %}"MSKU DTCS Lab selected publications"{% endif %},
+  "itemListElement": [
+    {%- assign pos = 0 -%}
+    {%- for y in site.data.publications %}
+    {%- for p in y.list %}
+    {%- assign pos = pos | plus: 1 -%}
+    {%- if pos > 1 %},{% endif %}
+    {
+      "@type": "ListItem",
+      "position": {{ pos }},
+      "item": {
+        "@type": "ScholarlyArticle",
+        "headline": {{ p.title | jsonify }},
+        "name": {{ p.title | jsonify }},
+        "author": {{ p.authors | jsonify }},
+        "datePublished": "{{ y.year }}",
+        "description": {{ p.venue | jsonify }}
+        {%- if p.doi and p.doi != "" %},
+        "sameAs": {{ "https://doi.org/" | append: p.doi | jsonify }},
+        "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ p.doi | jsonify }} }
+        {%- elsif p.url and p.url != "" %},
+        "sameAs": {{ p.url | jsonify }}
+        {%- endif %}
+      }
+    }
+    {%- endfor %}
+    {%- endfor %}
+  ]
+}
+</script>
+{%- endif %}

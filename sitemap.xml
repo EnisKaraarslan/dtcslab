@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for p in site.pages %}
+{%- if p.layout == "default" and p.ref %}
+{%- assign other = "en" -%}{%- if p.lang == "en" -%}{%- assign other = "tr" -%}{%- endif %}
+  <url>
+    <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+    <xhtml:link rel="alternate" hreflang="{{ p.lang }}" href="{{ p.url | absolute_url | xml_escape }}"/>
+    {%- if p.alt %}
+    <xhtml:link rel="alternate" hreflang="{{ other }}" href="{{ p.alt | absolute_url | xml_escape }}"/>
+    {%- endif %}
+    <priority>{% if p.ref == "home" %}1.0{% else %}0.7{% endif %}</priority>
+  </url>
+{%- endif %}
+{%- endfor %}
+</urlset>

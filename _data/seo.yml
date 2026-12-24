@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------
+# ARAMA MOTORU / SOSYAL MEDYA AÇIKLAMALARI
+# Her sayfanın Google sonuçlarında ve paylaşım kartlarında görünen
+# kısa açıklaması. 150-160 karakteri geçmemeye çalışın.
+# Anahtar, sayfanın "ref" değeridir (sayfa dosyasının başındaki ref).
+# ---------------------------------------------------------------
+tagline:
+  tr: "Dijital Teknolojiler ve Siber Güvenlik Laboratuvarı"
+  en: "Digital Technologies and Cyber Security Lab"
+
+pages:
+  home:
+    tr: "MSKÜ DTCS Lab: Muğla Sıtkı Koçman Üniversitesi'nde siber güvenlik, yapay zekâ ve merkeziyetsiz sistemler üzerine çalışan proje odaklı araştırma laboratuvarı."
+    en: "MSKU DTCS Lab: a project-driven research lab at Muğla Sıtkı Koçman University working on cyber security, artificial intelligence and decentralised systems."
+  about:
+    tr: "MSKÜ DTCS Lab'ın kuruluşu, tarihçesi, misyonu ve Araştırma Laboratuvarları Merkezi'ndeki çalışma ortamı."
+    en: "The founding, history and mission of MSKU DTCS Lab and its working environment at the Research Laboratories Center."
+  research:
+    tr: "Araştırma alanlarımız, çalışma gruplarımız, TÜBİTAK ve COST projelerimiz: yapay zekâ ajanlarının güvenliği, sıfır bilgi ispatları, post-kuantum geçiş, sağlık bilişimi."
+    en: "Our research areas, working groups and TÜBİTAK and COST projects: AI agent security, zero-knowledge proofs, post-quantum migration and health informatics."
+  people:
+    tr: "MSKÜ DTCS Lab ekibi: öğretim üyeleri, araştırmacılar ve lisansüstü öğrenciler."
+    en: "The MSKU DTCS Lab team: faculty members, researchers and graduate students."
+  alumni:
+    tr: "MSKÜ DTCS Lab'da çalışmış eski öğrencilerimiz ve laboratuvarda yürüttükleri projeler."
+    en: "Alumni of MSKU DTCS Lab and the projects they carried out in the lab."
+  publications:
+    tr: "MSKÜ DTCS Lab üyelerinin seçilmiş yayınları: blokzincir, sıfır bilgi ispatları, federe öğrenme, RAG destekli dil modelleri, metaverse ve dijital ikiz."
+    en: "Selected publications by MSKU DTCS Lab members: blockchain, zero-knowledge proofs, federated learning, RAG-supported language models, the metaverse and digital twins."
+  achievements:
+    tr: "Öğrenci ekiplerimizin TEKNOFEST, TÜBİTAK 2242 ve SAYZEK yarışmalarındaki dereceleri ile laboratuvarın patenti."
+    en: "Results of our student teams at TEKNOFEST, TÜBİTAK 2242 and SAYZEK competitions, and the lab's patent."
+  events:
+    tr: "MSKÜ DTCS Lab'ın yıllara göre etkinlikleri: kongre bildirileri, NATO SPS çalıştayları, paneller, seminerler ve yarışmalar."
+    en: "MSKU DTCS Lab events year by year: congress papers, NATO SPS workshops, panels, seminars and competitions."
+  talks:
+    tr: "MSKÜ DTCS Lab üyelerinin sunumları, seminerleri ve paylaşılan sunum dosyaları."
+    en: "Talks and seminars by MSKU DTCS Lab members, with shared slides."
+  gallery:
+    tr: "MSKÜ DTCS Lab'dan fotoğraflar: laboratuvar, yarışmalar, çalıştaylar ve etkinlikler."
+    en: "Photos from MSKU DTCS Lab: the lab, competitions, workshops and events."
+  contact:
+    tr: "MSKÜ DTCS Lab ile iletişim, laboratuvarın kampüsteki yeri ve iş birliği alanları."
+    en: "Contact MSKU DTCS Lab, find the lab on campus and see our areas of collaboration."
