@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------
+# BİZE KATILIN (Ana sayfa ve Ekip sayfasındaki bölüm)
+# Öğrenci adaylarına yönelik çağrılar. Kart eklemek için "cards"
+# altına yeni bir blok kopyalayın; madde eklemek için "points"
+# altına bir satır ekleyin.
+# ---------------------------------------------------------------
+title:
+  tr: "Bize katılın"
+  en: "Join us"
+intro:
+  tr: "Lisans ve lisansüstü öğrencilerle proje odaklı çalışıyoruz. Tez yapmak, proje önerisi hazırlamak ya da bir yarışma ekibi kurmak istiyorsanız bize yazın."
+  en: "We work with undergraduate and graduate students on real projects. Write to us if you want to do a thesis, prepare a project proposal or form a competition team."
+
+cards:
+  - tag: "01"
+    title: { tr: "Tez konuları", en: "Thesis topics" }
+    text:
+      tr: "Bitirme projesi ve yüksek lisans tezleri için güncel konularımız:"
+      en: "Our current topics for graduation projects and MSc theses:"
+    points:
+      - { tr: "Yapay zekâ ajanlarının güvenliği ve merkeziyetsiz kimliği", en: "Security and decentralised identity of AI agents" }
+      - { tr: "Sıfır bilgi ispatları ve blokzincir", en: "Zero-knowledge proofs and blockchain" }
+      - { tr: "Post-kuantum kriptografiye geçiş", en: "Migration to post-quantum cryptography" }
+      - { tr: "İHA ve uydu sürülerinin güvenliği", en: "Security of UAV and satellite swarms" }
+      - { tr: "Sentetik veri üretimi ve değerlendirilmesi", en: "Synthetic data generation and evaluation" }
+
+  - tag: "02"
+    title: { tr: "TÜBİTAK 2209 projeleri", en: "TÜBİTAK 2209 projects" }
+    text:
+      tr: "TÜBİTAK 2209-A ve 2209-B başvurusu yapmak isteyen öğrencilere, fikir aşamasından proje önerisinin yazımına kadar danışmanlık yapıyoruz."
+      en: "We advise students applying to TÜBİTAK 2209-A and 2209-B, from the first idea to the written proposal."
+
+  - tag: "03"
+    title: { tr: "TEKNOFEST 2027 ve TÜBİTAK 2242", en: "TEKNOFEST 2027 and TÜBİTAK 2242" }
+    text:
+      tr: "Yarışma ekiplerine danışmanlık yapıyoruz. TEKNOFEST 2027 için özellikle şu ekipleri bekliyoruz:"
+      en: "We mentor competition teams. For TEKNOFEST 2027 we especially welcome teams for:"
+    points:
+      - { tr: "Siber güvenlik yarışmaları", en: "Cyber security competitions" }
+      - { tr: "Blokzincir yarışması", en: "The blockchain competition" }
+      - { tr: "TÜBİTAK 2242 Üniversite Öğrencileri Araştırma Proje Yarışmaları", en: "TÜBİTAK 2242 University Students Research Project Competitions" }
+
+cta:
+  label: { tr: "Bize yazın", en: "Write to us" }
+  note:
+    tr: "İlgilendiğiniz konuyu ve kısa bir özgeçmişinizi eklemeniz yeterli."
+    en: "Just tell us the topic you are interested in and add a short CV."

@@ -14,7 +14,7 @@
       <p class="actions">
         {%- for n in site.data.nav -%}
           {%- if n.ref == "research" %}<a class="btn" href="{{ n[L] | relative_url }}">{% if L == "tr" %}Araştırmalarımız{% else %}Our research{% endif %}</a>{% endif -%}
-          {%- if n.ref == "contact" %}<a class="btn ghost" href="{{ n[L] | relative_url }}">{% if L == "tr" %}Bize katılın{% else %}Join us{% endif %}</a>{% endif -%}
+          {%- if n.ref == "contact" %}<a class="btn ghost" href="#join">{% if L == "tr" %}Bize katılın{% else %}Join us{% endif %}</a>{% endif -%}
         {%- endfor -%}
       </p>
     </div>
@@ -60,6 +60,8 @@
     </ul>
   </div>
 </section>
+
+{% include join.html %}
 
 <section class="band">
   <div class="wrap">

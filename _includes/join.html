@@ -1,0 +1,26 @@
+{%- comment -%} "Bize katılın" bölümü. İçerik: _data/join.yml. "L" (dil) çağıran sayfadan gelir. {%- endcomment -%}
+{%- assign J = site.data.join -%}
+<section class="band join" id="join">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Öğrenciler için{% else %}For students{% endif %}</p>
+    <h2>{{ J.title[L] }}</h2>
+    <p class="lead">{{ J.intro[L] }}</p>
+    <div class="grid three">
+      {%- for i in J.cards %}
+      <article class="card area">
+        <span class="tag">{{ i.tag }}</span>
+        <h3>{{ i.title[L] }}</h3>
+        <p>{{ i.text[L] }}</p>
+        {%- if i.points %}
+        <ul class="plist">
+          {%- for p in i.points %}
+          <li>{{ p[L] }}</li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="join-cta"><a class="btn" href="mailto:{{ site.email }}?subject={% if L == 'tr' %}DTCS%20Lab%20-%20Kat%C4%B1l%C4%B1m{% else %}DTCS%20Lab%20-%20Joining{% endif %}">{{ J.cta.label[L] }}</a><span>{{ J.cta.note[L] }}</span></p>
+  </div>
+</section>
