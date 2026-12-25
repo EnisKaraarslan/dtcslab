@@ -37,7 +37,15 @@ groups:
       - { tr: "Yapay zekâ ajanlarının kimliği ve yetkilendirilmesi", en: "Identity and authorisation of AI agents" }
       - { tr: "Ajanlar için merkeziyetsiz kimlik", en: "Decentralised identity for agents" }
       - { tr: "Otonom ajanların sağlık gibi kritik alanlarda getirdiği riskler", en: "Risks of autonomous agents in critical domains such as healthcare" }
-    members: ["Enis Karaarslan", "Efe Eftekin", "Murat Görkem Kahya", "Sefa Tuncer", "Yusuf Buğra Tanay"]
+    # Ekip sayfasında kaydı olmayan üyeler için rol burada yazılır: { name: "...", role: { tr: "...", en: "..." } }
+    members:
+      - "Enis Karaarslan"
+      - "Efe Eftekin"
+      - "Murat Görkem Kahya"
+      - { name: "Berat Karaman", role: { tr: "Lisans öğrencisi", en: "BSc student" } }
+      - { name: "Mustafa Morsy", role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" } }
+      - "Sefa Tuncer"
+      - "Yusuf Buğra Tanay"
     status:
       - { tr: "Yayınlar dergilerde hakemlik sürecinde.", en: "Papers are under review at journals." }
       - { tr: "Proje önerileri yazım aşamasında.", en: "Project proposals are being written." }
@@ -95,7 +103,7 @@ groups:
         state: { tr: "Sürüyor", en: "In progress" }
         output: { tr: "Makale hakem sürecinde.", en: "Journal article under review." }
     publications:
-      - text: "Beyond Fidelity: A Multi-Dimensional Evaluation of Synthetic Data Generation for Rare-Disease Cohorts. 5th International Symposium on Graduate Research (DEUISGR 2026), 2026."
+      - text: "Kürtünlüoğlu P., Karaarslan E. Beyond Fidelity: A Multi-Dimensional Evaluation of Synthetic Data Generation for Rare-Disease Cohorts. 5th International Symposium on Graduate Research (DEUISGR 2026), 2026."
   - title: { tr: "Gelecek Olasılıkları için Spekülatif Tasarım (SDFP)", en: "Speculative Design for Future Possibilities (SDFP)" }
     text:
       tr: "Teknolojinin olası geleceklerini spekülatif tasarım yöntemleriyle tartışmak."

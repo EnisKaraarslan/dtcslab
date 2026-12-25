@@ -39,10 +39,11 @@
       <p class="kicker">{% if L == "tr" %}Ekip{% else %}Team{% endif %}</p>
       <ul class="groups members">
         {%- for m in G.members %}
-        {%- assign role = "" -%}
-        {%- for p in site.data.people.faculty -%}{%- if p.name == m -%}{%- assign role = p.role[L] -%}{%- endif -%}{%- endfor -%}
-        {%- for p in site.data.people.students -%}{%- if p.name == m -%}{%- assign role = p.role[L] -%}{%- endif -%}{%- endfor %}
-        <li><strong>{{ m }}</strong>{% if role != "" %}<span>{{ role }}</span>{% endif %}</li>
+        {%- assign who = m -%}{%- assign role = "" -%}
+        {%- if m.name -%}{%- assign who = m.name -%}{%- assign role = m.role[L] -%}{%- endif -%}
+        {%- for p in site.data.people.faculty -%}{%- if p.name == who -%}{%- assign role = p.role[L] -%}{%- endif -%}{%- endfor -%}
+        {%- for p in site.data.people.students -%}{%- if p.name == who -%}{%- assign role = p.role[L] -%}{%- endif -%}{%- endfor %}
+        <li><strong>{{ who }}</strong>{% if role != "" %}<span>{{ role }}</span>{% endif %}</li>
         {%- endfor %}
       </ul>
       <p class="more"><a href="{{ people_url | relative_url }}">{% if L == "tr" %}Tüm ekip{% else %}The whole team{% endif %} →</a></p>
