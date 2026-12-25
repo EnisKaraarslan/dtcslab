@@ -1,0 +1,108 @@
+{%- assign L = page.lang | default: "tr" -%}
+{%- assign G = nil -%}
+{%- for g in site.data.research.groups -%}{%- if g.slug == page.group -%}{%- assign G = g -%}{%- endif -%}{%- endfor -%}
+{%- assign research_url = "/" -%}{%- assign people_url = "/" -%}{%- assign home_url = "/" -%}
+{%- for n in site.data.nav -%}
+  {%- if n.ref == "research" -%}{%- assign research_url = n[L] -%}{%- endif -%}
+  {%- if n.ref == "people" -%}{%- assign people_url = n[L] -%}{%- endif -%}
+  {%- if n.ref == "home" -%}{%- assign home_url = n[L] -%}{%- endif -%}
+{%- endfor -%}
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker"><a href="{{ research_url | relative_url }}">{% if L == "tr" %}Araştırma{% else %}Research{% endif %}</a> · {% if L == "tr" %}Çalışma grubu{% else %}Working group{% endif %}</p>
+    <h1>{{ G.title[L] }}</h1>
+    <p class="lead">{{ G.summary[L] | default: G.text[L] }}</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split top">
+    <div>
+      {%- if G.topics %}
+      <p class="kicker">{% if L == "tr" %}Çalışma konuları{% else %}What we work on{% endif %}</p>
+      <ul class="plist">
+        {%- for t in G.topics %}
+        <li>{{ t[L] }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      {%- if G.status %}
+      <p class="kicker gap">{% if L == "tr" %}Güncel durum{% else %}Current status{% endif %}</p>
+      <ul class="plist">
+        {%- for s in G.status %}
+        <li>{{ s[L] }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+    <div>
+      <p class="kicker">{% if L == "tr" %}Ekip{% else %}Team{% endif %}</p>
+      <ul class="groups members">
+        {%- for m in G.members %}
+        {%- assign role = "" -%}
+        {%- for p in site.data.people.faculty -%}{%- if p.name == m -%}{%- assign role = p.role[L] -%}{%- endif -%}{%- endfor -%}
+        {%- for p in site.data.people.students -%}{%- if p.name == m -%}{%- assign role = p.role[L] -%}{%- endif -%}{%- endfor %}
+        <li><strong>{{ m }}</strong>{% if role != "" %}<span>{{ role }}</span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      <p class="more"><a href="{{ people_url | relative_url }}">{% if L == "tr" %}Tüm ekip{% else %}The whole team{% endif %} →</a></p>
+    </div>
+  </div>
+</section>
+
+{%- if G.theses %}
+<section class="band alt">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Tezler{% else %}Theses{% endif %}</p>
+    <div class="grid two">
+      {%- for t in G.theses %}
+      <article class="card">
+        <p class="meta"><span class="chip">{{ t.level[L] }}</span><span class="badge{% unless t.done %} soft{% endunless %}">{{ t.state[L] }}</span></p>
+        <h3>{{ t.title[L] }}</h3>
+        <p>{{ t.author }}</p>
+        {%- if t.output %}<p>{{ t.output[L] }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{%- if G.publications %}
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}Yayınlar{% else %}Publications{% endif %}</p>
+    <ol class="pubs">
+      {%- for b in G.publications %}
+      <li>{{ b.text }}{% if b.url and b.url != "" %} <a href="{{ b.url }}" rel="noopener">{% if L == "tr" %}Bağlantı{% else %}Link{% endif %}</a>{% endif %}</li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+{%- endif %}
+
+{%- if G.related %}
+<section class="band alt">
+  <div class="wrap">
+    <p class="kicker">{% if L == "tr" %}İlgili projeler ve etkinlikler{% else %}Related projects and events{% endif %}</p>
+    <ul class="plist">
+      {%- for x in G.related %}
+      <li>{{ x[L] }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band">
+  <div class="wrap">
+    <p class="note first">
+      {%- if L == "tr" -%}
+      Bu grup ortak projelere ve yeni öğrencilere açıktır. Birlikte çalışmak için <a href="mailto:{{ site.email }}">{{ site.email }}</a> adresine yazabilir ya da <a href="{{ home_url | relative_url }}#join">Bize katılın</a> bölümüne bakabilirsiniz.
+      {%- else -%}
+      This group is open to joint projects and new students. To work with us, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a> or see the <a href="{{ home_url | relative_url }}#join">Join us</a> section.
+      {%- endif -%}
+    </p>
+    <p class="more"><a href="{{ research_url | relative_url }}">← {% if L == "tr" %}Tüm çalışma grupları{% else %}All working groups{% endif %}</a></p>
+  </div>
+</section>

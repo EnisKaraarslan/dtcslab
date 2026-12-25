@@ -55,7 +55,7 @@
     </div>
     <ul class="groups">
       {%- for g in site.data.research.groups %}
-      <li><strong>{% if g.url and g.url != "" %}<a href="{{ g.url }}" rel="noopener">{{ g.title[L] }}</a>{% else %}{{ g.title[L] }}{% endif %}</strong><span>{{ g.text[L] }}</span></li>
+      <li><strong>{% if g.page %}<a href="{{ g.page[L] | relative_url }}">{{ g.title[L] }}</a>{% elsif g.url and g.url != "" %}<a href="{{ g.url }}" rel="noopener">{{ g.title[L] }}</a>{% else %}{{ g.title[L] }}{% endif %}</strong><span>{{ g.text[L] }}</span></li>
       {%- endfor %}
     </ul>
   </div>

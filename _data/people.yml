@@ -9,6 +9,8 @@
 #     topic: { tr: "Çalışma konusu", en: "Research topic" }
 #     photo: "ad-soyad.jpg"                         # assets/people/ içine koyun
 #     url: "https://..."                            # kişisel sayfa / LinkedIn
+#     orcid: "0000-0000-0000-0000"                  # yalnızca numara (isteğe bağlı)
+#     scholar: "https://scholar.google.com/..."     # Google Scholar profili (isteğe bağlı)
 #
 # Mezun olan/ayrılan kişiyi buradan silip _data/alumni.yml dosyasına taşıyın.
 # ---------------------------------------------------------------
@@ -21,6 +23,8 @@ faculty:
       tr: "Bilgisayar Mühendisliği · Siber Güvenlik Anabilim Dalı"
       en: "Computer Engineering · Division of Cyber Security"
     url: "https://eniskaraarslan.github.io"
+    orcid: "0000-0002-3595-8783"
+    scholar: "https://scholar.google.com/citations?user=D3dqZ5UAAAAJ"
 
   - name: "Gözde Ersoy"
     title: { tr: "Dr.", en: "Dr." }
@@ -29,6 +33,8 @@ faculty:
       tr: "Bilim kurgu ve sorumlu yapay zekâ, SDFP Stüdyo lideri"
       en: "Science fiction and responsible AI, SDFP Studio leader"
     url: "https://gozdeersoy.github.io/sdfpstudio-en/"
+    orcid: "0000-0002-2114-0278"
+    scholar: "https://share.google/U5rz6jh3Q3rCbvv37"
 
   - name: "Senem Yazıcı Yılmaz"
     title: { tr: "Doç. Dr.", en: "Assoc. Prof. Dr." }
@@ -37,6 +43,7 @@ faculty:
       tr: "Turizm teknolojileri ve girişimcilik"
       en: "Tourism technologies and entrepreneurship"
     url: "https://www.mu.edu.tr/tr/personel/senemyazici"
+    scholar: "https://scholar.google.com/citations?user=z1tr-BQAAAAJ"
 
   - name: "Yalçın Gölcük"
     title: { tr: "Prof. Dr.", en: "Prof. Dr." }
@@ -45,6 +52,8 @@ faculty:
       tr: "Tıbbi Bilişim"
       en: "Medical Informatics"
     url: "https://www.mu.edu.tr/tr/personel/yalcingolcuk"
+    orcid: "0000-0002-8530-8607"
+    scholar: "https://scholar.google.com/citations?user=ZTZFwdQAAAAJ"
 
 students:
   - name: "Efe Eftekin"

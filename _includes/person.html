@@ -19,5 +19,11 @@
     {%- if p.topic %}<p>{{ p.topic[L] }}</p>{% endif %}
     {%- if p.work %}<p>{{ p.work[L] }}</p>{% endif %}
     {%- if p.now %}<p class="now">{{ p.now[L] }}</p>{% endif %}
+    {%- if p.orcid or p.scholar %}
+    <p class="ids">
+      {%- if p.orcid and p.orcid != "" %}<a href="https://orcid.org/{{ p.orcid }}" rel="noopener" title="ORCID {{ p.orcid }}">ORCID</a>{% endif %}
+      {%- if p.scholar and p.scholar != "" %}<a href="{{ p.scholar }}" rel="noopener">Google Scholar</a>{% endif %}
+    </p>
+    {%- endif %}
   </div>
 </article>

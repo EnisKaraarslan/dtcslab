@@ -100,7 +100,7 @@
       <nav id="nav" class="nav">
         {%- for n in site.data.nav -%}
           {%- if n.menu %}
-        <a href="{{ n[L] | relative_url }}"{% if n.ref == page.ref %} class="on" aria-current="page"{% endif %}>{{ n.label[L] }}</a>
+        <a href="{{ n[L] | relative_url }}"{% if n.ref == page.ref %} class="on" aria-current="page"{% elsif n.ref == page.parent %} class="on"{% endif %}>{{ n.label[L] }}</a>
           {%- endif -%}
         {%- endfor %}
         {%- if page.alt %}

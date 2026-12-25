@@ -33,9 +33,11 @@
     <div class="grid two">
       {%- for g in site.data.research.groups %}
       <article class="card">
-        <h3>{% if g.url and g.url != "" %}<a href="{{ g.url }}" rel="noopener">{{ g.title[L] }}</a>{% else %}{{ g.title[L] }}{% endif %}</h3>
+        <h3>{% if g.page %}<a href="{{ g.page[L] | relative_url }}">{{ g.title[L] }}</a>{% elsif g.url and g.url != "" %}<a href="{{ g.url }}" rel="noopener">{{ g.title[L] }}</a>{% else %}{{ g.title[L] }}{% endif %}</h3>
         <p>{{ g.text[L] }}</p>
-        {%- if g.url and g.url != "" %}
+        {%- if g.page %}
+        <p class="links"><a href="{{ g.page[L] | relative_url }}">{% if L == "tr" %}Grubun sayfası{% else %}Group page{% endif %} →</a></p>
+        {%- elsif g.url and g.url != "" %}
         <p class="links"><a href="{{ g.url }}" rel="noopener">{% if L == "tr" %}Grubun sayfası{% else %}Group page{% endif %} →</a></p>
         {%- endif %}
       </article>

@@ -17,19 +17,85 @@ areas:
       tr: "Metaverse ve sürükleyici teknolojiler, turizmde dijitalleşme, blokzincir ve oyunlaştırma, kültürel mirasın dijitalleştirilmesi; bilim kurgu ve yapay zekâ anlatıları üzerinden sorumlu yapay zekâ ve spekülatif tasarım."
       en: "The metaverse and immersive technologies, digitalisation in tourism, blockchain and gamification, digitisation of cultural heritage; responsible AI through science fiction and AI narratives, and speculative design."
 
+# ---------------------------------------------------------------
+# ÇALIŞMA GRUPLARI. "slug" ve "page" alanı olan her grubun kendi sayfası
+# vardır (calisma-gruplari/ ve en/groups/ klasörlerindeki dosyalar).
+# Sayfada görünenler: summary, topics, members, status, publications,
+# theses, related. Kullanmadığınız alanı silebilirsiniz.
+# ---------------------------------------------------------------
 groups:
   - title: { tr: "Yapay Zekâ Ajanları ve Ajan Tabanlı YZ Güvenliği", en: "AI Agent and Agentic AI Security" }
     text:
       tr: "Yapay zekâ ajanlarının ve ajan tabanlı sistemlerin güvenliği."
       en: "Security of AI agents and agentic systems."
+    slug: "agents"
+    page: { tr: "/calisma-gruplari/yz-ajanlari/", en: "/en/groups/ai-agents/" }
+    summary:
+      tr: "Kendi başına plan yapan, araç kullanan ve başka sistemlerle konuşan yapay zekâ ajanlarının güvenliğini çalışıyoruz. Odağımız ajanların kimliği, yetkilendirilmesi ve otonom sistemlerin getirdiği yeni riskler."
+      en: "We study the security of AI agents that plan on their own, use tools and talk to other systems. Our focus is agent identity, authorisation and the new risks that autonomous systems bring."
+    topics:
+      - { tr: "Yapay zekâ ajanlarının kimliği ve yetkilendirilmesi", en: "Identity and authorisation of AI agents" }
+      - { tr: "Ajanlar için merkeziyetsiz kimlik", en: "Decentralised identity for agents" }
+      - { tr: "Otonom ajanların sağlık gibi kritik alanlarda getirdiği riskler", en: "Risks of autonomous agents in critical domains such as healthcare" }
+    members: ["Enis Karaarslan", "Efe Eftekin", "Murat Görkem Kahya", "Sefa Tuncer", "Yusuf Buğra Tanay"]
+    status:
+      - { tr: "Yayınlar dergilerde hakemlik sürecinde.", en: "Papers are under review at journals." }
+      - { tr: "Proje önerileri yazım aşamasında.", en: "Project proposals are being written." }
+    related:
+      - { tr: "Tıp Bilişimi Kongresi, “Veri Güvenliği 5.0: Sağlıkta Siber Tehditler ve Yapay Zekâ” paneli: otonom yapay zekâ ajanlarının getirdiği riskler (3 Aralık 2026)", en: "Medical Informatics Congress, panel “Data Security 5.0: Cyber Threats and AI in Healthcare”: risks brought by autonomous AI agents (3 December 2026)" }
   - title: { tr: "Sürü Güvenliği", en: "Swarm Security" }
     text:
       tr: "İHA ve uydu sürülerinde güvenli, merkeziyetsiz ve kuantum sonrası döneme dayanıklı iletişim."
       en: "Secure, decentralised and post-quantum-resilient communication for UAV and satellite swarms."
+    slug: "swarm"
+    page: { tr: "/calisma-gruplari/suru-guvenligi/", en: "/en/groups/swarm-security/" }
+    summary:
+      tr: "Drone, İHA ve uydu sürülerinin kendi aralarındaki iletişimini güvenli kılmak için çalışıyoruz: merkezi bir otoriteye bağlı olmayan, sıfır bilgi ispatlarına dayanan ve kuantum sonrası döneme dayanıklı protokoller."
+      en: "We work on securing communication within drone, UAV and satellite swarms: protocols that do not depend on a central authority, build on zero-knowledge proofs and remain secure in the post-quantum era."
+    topics:
+      - { tr: "Sürü üyelerinin sıfır bilgi ispatlarıyla doğrulanması", en: "Verifying swarm members with zero-knowledge proofs" }
+      - { tr: "Kuantum sonrası döneme dayanıklı sürü haberleşmesi", en: "Post-quantum-secure swarm communication" }
+      - { tr: "İHA ve uydu sürülerinde merkeziyetsiz güvenlik altyapısı", en: "Decentralised security infrastructure for UAV and satellite swarms" }
+    members: ["Enis Karaarslan", "Murat Görkem Kahya", "Mehmet Mikayil Karaman", "Şevval Özekinci"]
+    publications:
+      - text: "Kahya M. G., Karaarslan E. zkSwarm: Post-Quantum Secure Zero-Knowledge Protocol For Cooperative Satellite Swarms. International Astronautical Congress (IAC 2026)."
+    related:
+      - { tr: "ZKSWARM: TEKNOFEST 2025 Güvenli Uydu Haberleşmesi Yarışması Türkiye finalisti", en: "ZKSWARM: national finalist, TEKNOFEST 2025 Secure Satellite Communication Competition" }
+      - { tr: "TÜBİTAK 2209 projesi: ZKSWARM, uydu sürüleri güvenliği", en: "TÜBİTAK 2209 project: ZKSWARM, security of satellite swarms" }
+      - { tr: "TÜBİTAK 2209 projesi: Sürü Robotiği Sistemlerinde Gizlilik: Sıfır Bilgi İspatı ile Güvenli Üyelik Doğrulaması ve Anonim Oylama", en: "TÜBİTAK 2209 project: Privacy in Swarm Robotics: Secure Membership Verification and Anonymous Voting with Zero-Knowledge Proofs" }
+      - { tr: "Uluslararası Astronotik Kongresi (IAC 2026) bildirisi, 5–9 Ekim 2026", en: "Paper at the International Astronautical Congress (IAC 2026), 5–9 October 2026" }
   - title: { tr: "Yapay Zekâ ile Sentetik Veri Üretimi", en: "Synthetic Data Generation with AI" }
     text:
       tr: "Yapay zekâ yöntemleriyle sentetik veri üretimi ve değerlendirilmesi."
       en: "Generating and evaluating synthetic data with AI methods."
+    slug: "synthetic"
+    page: { tr: "/calisma-gruplari/sentetik-veri/", en: "/en/groups/synthetic-data/" }
+    summary:
+      tr: "Gerçek verinin az, hassas ya da paylaşılamaz olduğu alanlarda yapay zekâ ile sentetik veri üretiyor ve bu verinin ne kadar gerçekçi, yararlı ve mahremiyet açısından güvenli olduğunu ölçüyoruz."
+      en: "Where real data is scarce, sensitive or cannot be shared, we generate synthetic data with AI and measure how realistic, useful and privacy-safe it is."
+    topics:
+      - { tr: "Siber güvenlik testleri için sentetik ağ trafiği", en: "Synthetic network traffic for cyber security testing" }
+      - { tr: "Nadir hastalık kohortları için sentetik sağlık verisi", en: "Synthetic health data for rare-disease cohorts" }
+      - { tr: "Sentetik verinin çok boyutlu değerlendirilmesi ve veri mahremiyeti", en: "Multi-dimensional evaluation of synthetic data, and data privacy" }
+    members: ["Enis Karaarslan", "Pınar Kürtünlüoğlu"]
+    theses:
+      - title:
+          tr: "Siber güvenlik testleri için yapay zekâ tabanlı sentetik ağ trafiği üretim yöntemlerinin iyileştirilmesi"
+          en: "Improving AI-based synthetic network traffic generation methods for cyber security testing"
+        author: "Mahmut Çağatay Çoban"
+        level: { tr: "Yüksek lisans tezi", en: "MSc thesis" }
+        state: { tr: "Tamamlandı", en: "Completed" }
+        done: true
+        output: { tr: "Makale revizyon sürecinde.", en: "Journal article under revision." }
+      - title:
+          tr: "Yapay Zekâ Tabanlı Sentetik Veri Üretimi: Tıbbi Araştırmalarda Nadir Hastalıklarda Kullanımı ve Veri Mahremiyeti Çözümleri"
+          en: "AI-Based Synthetic Data Generation: Use for Rare Diseases in Medical Research and Data Privacy Solutions"
+        author: "Pınar Kürtünlüoğlu"
+        level: { tr: "Yüksek lisans tezi", en: "MSc thesis" }
+        state: { tr: "Sürüyor", en: "In progress" }
+        output: { tr: "Makale hakem sürecinde.", en: "Journal article under review." }
+    publications:
+      - text: "Beyond Fidelity: A Multi-Dimensional Evaluation of Synthetic Data Generation for Rare-Disease Cohorts. 5th International Symposium on Graduate Research (DEUISGR 2026), 2026."
   - title: { tr: "Gelecek Olasılıkları için Spekülatif Tasarım (SDFP)", en: "Speculative Design for Future Possibilities (SDFP)" }
     text:
       tr: "Teknolojinin olası geleceklerini spekülatif tasarım yöntemleriyle tartışmak."

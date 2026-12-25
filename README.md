@@ -23,6 +23,7 @@ Siteyi kişisel sitenizin deposunda bir alt klasör olarak değil, ayrı depo ol
 | Ekip üyesi (hoca / öğrenci) | `_data/people.yml` |
 | Eski öğrenci / mezun | `_data/alumni.yml` |
 | "Bize katılın" çağrıları | `_data/join.yml` |
+| Çalışma grubu sayfaları | `_data/research.yml` içinde `groups` |
 | Arama motoru açıklamaları | `_data/seo.yml` |
 | Seçilmiş yayın | `_data/publications.yml` |
 | Başarı / ödül | `_data/achievements.yml` |

@@ -42,3 +42,12 @@ pages:
   contact:
     tr: "MSKÜ DTCS Lab ile iletişim, laboratuvarın kampüsteki yeri ve iş birliği alanları."
     en: "Contact MSKU DTCS Lab, find the lab on campus and see our areas of collaboration."
+  group-agents:
+    tr: "MSKÜ DTCS Lab Yapay Zekâ Ajanları ve Ajan Tabanlı YZ Güvenliği çalışma grubu: ajanların kimliği, yetkilendirilmesi ve otonom sistemlerin riskleri."
+    en: "The AI Agent and Agentic AI Security working group at MSKU DTCS Lab: agent identity, authorisation and the risks of autonomous systems."
+  group-swarm:
+    tr: "MSKÜ DTCS Lab Sürü Güvenliği çalışma grubu: İHA ve uydu sürüleri için sıfır bilgi ispatlarına dayalı, kuantum sonrası döneme dayanıklı güvenli iletişim (zkSwarm)."
+    en: "The Swarm Security working group at MSKU DTCS Lab: zero-knowledge-based, post-quantum-secure communication for UAV and satellite swarms (zkSwarm)."
+  group-synthetic:
+    tr: "MSKÜ DTCS Lab Yapay Zekâ ile Sentetik Veri Üretimi çalışma grubu: siber güvenlik testleri ve nadir hastalık araştırmaları için sentetik veri, değerlendirme ve mahremiyet."
+    en: "The Synthetic Data Generation with AI working group at MSKU DTCS Lab: synthetic data for security testing and rare-disease research, evaluation and privacy."
