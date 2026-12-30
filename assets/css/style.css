@@ -259,3 +259,4 @@ p { margin: 0 0 1em; }
 .badge.soft { background: #ece5d8; color: #5d4a2c; }
 .note.first { margin-top: 0; }
 .band .wrap > .plist { max-width: 52rem; }
+.pubs .chip { margin-right: .35rem; vertical-align: .08em; }

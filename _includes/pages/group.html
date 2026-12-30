@@ -75,7 +75,7 @@
     <p class="kicker">{% if L == "tr" %}Yayınlar{% else %}Publications{% endif %}</p>
     <ol class="pubs">
       {%- for b in G.publications %}
-      <li>{{ b.text }}{% if b.url and b.url != "" %} <a href="{{ b.url }}" rel="noopener">{% if L == "tr" %}Bağlantı{% else %}Link{% endif %}</a>{% endif %}</li>
+      <li>{% if b.kind %}<span class="chip">{{ b.kind[L] }}</span> {% endif %}{{ b.text }}{% if b.url and b.url != "" %} <a href="{{ b.url }}" rel="noopener">{% if L == "tr" %}Bağlantı{% else %}Link{% endif %}</a>{% endif %}</li>
       {%- endfor %}
     </ol>
   </div>
@@ -88,7 +88,7 @@
     <p class="kicker">{% if L == "tr" %}İlgili projeler ve etkinlikler{% else %}Related projects and events{% endif %}</p>
     <ul class="plist">
       {%- for x in G.related %}
-      <li>{{ x[L] }}</li>
+      <li>{{ x[L] }}{% if x.url and x.url != "" %} <a href="{{ x.url }}" rel="noopener">{% if L == "tr" %}Bağlantı{% else %}Link{% endif %}</a>{% endif %}</li>
       {%- endfor %}
     </ul>
   </div>

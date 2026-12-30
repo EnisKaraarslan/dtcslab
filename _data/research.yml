@@ -44,12 +44,28 @@ groups:
       - "Murat Görkem Kahya"
       - { name: "Berat Karaman", role: { tr: "Lisans öğrencisi", en: "BSc student" } }
       - { name: "Mustafa Morsy", role: { tr: "Yüksek lisans öğrencisi", en: "MSc student" } }
-      - "Sefa Tuncer"
+      - { name: "Sefa Tunçer", role: { tr: "Bağımsız araştırmacı", en: "Independent researcher" } }
       - "Yusuf Buğra Tanay"
     status:
       - { tr: "Yayınlar dergilerde hakemlik sürecinde.", en: "Papers are under review at journals." }
       - { tr: "Proje önerileri yazım aşamasında.", en: "Project proposals are being written." }
+    # Yayın satırı: text zorunlu; kind (tür etiketi) ve url isteğe bağlı.
+    publications:
+      - kind: { tr: "Kitap editörlüğü", en: "Edited book" }
+        text: "Aydın Ö., Karaarslan E., Selim A. (Ed.). Agentic AI in the Age of Autonomy with Concepts and Case Studies. Izmir Academy Association, 2026."
+        url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7239460"
+      - kind: { tr: "Kitap bölümü", en: "Book chapter" }
+        text: "Aydın Ö., Karaarslan E., Selim A. The Transformation of Autonomous AI Agents from Tool to Teammate in Software Systems. Agentic AI in the Age of Autonomy with Concepts and Case Studies, 2026, 66–78."
+      - kind: { tr: "Bildiri", en: "Paper" }
+        text: "Karaarslan E., Güler E., Yüce E. E., Coban C. Towards Log Analysis with AI Agents: Cowrie Case Study. arXiv:2509.05306."
+        url: "https://arxiv.org/abs/2509.05306"
+    # İlgili çalışma satırı: tr/en metin; url isteğe bağlı.
     related:
+      - tr: "Kitap çalışması (çağrı açık): Securing Autonomous Systems. Editörler: Enis Karaarslan, Sefa Tunçer."
+        en: "Book in preparation (call open): Securing Autonomous Systems. Editors: Enis Karaarslan, Sefa Tunçer."
+        url: "https://www.izmirakademi.org/jbcms/book/securing-autonomous-systems"
+      - tr: "Konuşma: NATO Barış ve Güvenlik için Bilim (SPS) Programı destekli “AI as Threat Multiplier: Security Implications Across Different Domains” çalıştayında Enis Karaarslan'ın “AI-Enhanced Hybrid Threats: A Computer Science Perspective” sunumu (Hibrit Savaş I paneli, 28–31 Ekim 2026). Sunumun ana konusu yapay zekâ ajanlarıydı."
+        en: "Talk: “AI-Enhanced Hybrid Threats: A Computer Science Perspective” by Enis Karaarslan at the NATO Science for Peace and Security (SPS) supported workshop “AI as Threat Multiplier: Security Implications Across Different Domains” (panel Hybrid Warfare I, 28–31 October 2026). The talk centred on AI agents."
       - { tr: "Tıp Bilişimi Kongresi, “Veri Güvenliği 5.0: Sağlıkta Siber Tehditler ve Yapay Zekâ” paneli: otonom yapay zekâ ajanlarının getirdiği riskler (3 Aralık 2026)", en: "Medical Informatics Congress, panel “Data Security 5.0: Cyber Threats and AI in Healthcare”: risks brought by autonomous AI agents (3 December 2026)" }
   - title: { tr: "Sürü Güvenliği", en: "Swarm Security" }
     text:
