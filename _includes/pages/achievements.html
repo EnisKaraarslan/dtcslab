@@ -16,10 +16,10 @@
 <section class="band">
   <div class="wrap narrow">
     {%- for y in site.data.achievements %}
-    <div class="year-block">
+    <div class="year-block" id="y{{ y.year }}">
       <h2 class="year-title">{{ y.year }}</h2>
       {%- for a in y.list %}
-      <article class="card award wide{% if a.highlight %} top{% endif %}">
+      <article class="card award wide{% if a.highlight %} top{% endif %}" id="a{{ y.year }}-{{ forloop.index }}">
         <p class="meta"><span class="badge">{{ a.result[L] }}</span></p>
         <h3>{{ a.contest[L] }}</h3>
         {%- if a.project %}<p class="project">{{ a.project[L] }}</p>{% endif %}

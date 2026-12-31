@@ -264,3 +264,13 @@ p { margin: 0 0 1em; }
 /* Dikey görsel (afiş, infografik): kırpılmadan gösterilir */
 .shot.inline.tall { max-width: 340px; }
 .shot.inline.tall img { aspect-ratio: auto; height: auto; object-fit: contain; }
+
+/* Ana sayfadaki tıklanabilir kartlar ve gidilen kaydın vurgulanması */
+a.card.link { display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: border-color .2s ease, transform .2s ease; }
+a.card.link:hover, a.card.link:focus-visible { border-color: var(--accent); color: inherit; transform: translateY(-2px); }
+a.card.link .go { margin: auto 0 0; padding-top: .9rem; font-weight: 500; font-size: .9rem; color: var(--ink); }
+a.card.link .go::after { content: ""; }
+a.card.link:hover .go { color: var(--accent); }
+[id^="e2"], [id^="a2"], [id^="a1"], [id^="e1"], .year-block { scroll-margin-top: 96px; }
+.timeline.events li:target, .card.award:target { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: var(--r); }
+@media (prefers-reduced-motion: reduce) { a.card.link { transition: none; } a.card.link:hover { transform: none; } }

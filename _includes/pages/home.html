@@ -66,14 +66,20 @@
 <section class="band">
   <div class="wrap">
     <p class="kicker">{% if L == "tr" %}Öne çıkan başarılar{% else %}Highlights{% endif %}</p>
+    {%- assign ach_url = "/" -%}{%- assign events_url = "/" -%}
+    {%- for n in site.data.nav -%}
+      {%- if n.ref == "achievements" -%}{%- assign ach_url = n[L] -%}{%- endif -%}
+      {%- if n.ref == "events" -%}{%- assign events_url = n[L] -%}{%- endif -%}
+    {%- endfor %}
     <div class="grid three">
       {%- for y in site.data.achievements limit: 2 -%}
         {%- for a in y.list limit: 2 %}
-      <article class="card award{% if a.highlight %} top{% endif %}">
+      <a class="card award link{% if a.highlight %} top{% endif %}" href="{{ ach_url | relative_url }}#a{{ y.year }}-{{ forloop.index }}">
         <p class="meta"><span class="year">{{ y.year }}</span><span class="badge">{{ a.result[L] }}</span></p>
         <h3>{{ a.contest[L] }}</h3>
         {%- if a.project %}<p>{{ a.project[L] }}</p>{% endif %}
-      </article>
+        <p class="go">{% if L == "tr" %}Ayrıntılar{% else %}Details{% endif %} →</p>
+      </a>
         {%- endfor -%}
       {%- endfor %}
     </div>
@@ -91,10 +97,11 @@
     <div class="grid three">
       {%- for y in site.data.events limit: 2 -%}
         {%- for e in y.list limit: 2 %}
-      <article class="card news">
+      <a class="card news link" href="{{ events_url | relative_url }}#e{{ y.year }}-{{ forloop.index }}">
         <p class="meta"><span class="year">{{ e.when[L] | default: y.year }}</span>{% if e.type %}<span class="chip">{{ e.type[L] }}</span>{% endif %}</p>
         <h3>{{ e.title[L] }}</h3>
-      </article>
+        <p class="go">{% if L == "tr" %}Ayrıntılar{% else %}Details{% endif %} →</p>
+      </a>
         {%- endfor -%}
       {%- endfor %}
     </div>
