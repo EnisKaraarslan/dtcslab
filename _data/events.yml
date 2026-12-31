@@ -9,12 +9,26 @@
 #       text:  { tr: "Kısa açıklama", en: "Short description" }
 #       place: { tr: "Yer", en: "Venue" }
 #       image: "galery/dosya-adi.jpg"    # assets/ içindeki yol (isteğe bağlı)
+#       image_en: "events/dosya-en.png"  # İngilizce sayfada farklı görsel (isteğe bağlı)
+#       image_tall: true                 # dikey görsel kırpılmadan gösterilsin (isteğe bağlı)
 #       link: "https://..."              # duyuru / haber bağlantısı (isteğe bağlı)
 #       link_en: "https://..."           # İngilizce sayfada farklı bağlantı gösterilecekse (isteğe bağlı)
 # ---------------------------------------------------------------
 
 - year: 2026
   list:
+    - when: { tr: "31 Aralık 2026", en: "31 December 2026" }
+      type: { tr: "Yeni yıl", en: "New Year" }
+      title:
+        tr: "Mutlu yıllar: 2027'yi ortak bir makaleyle kutluyoruz"
+        en: "Happy New Year: celebrating 2027 with a joint paper"
+      text:
+        tr: "2027 yılını ortak bir makale ile kutluyoruz. Verimli bir 2027 olması ve bir fark yaratabilmek umuduyla."
+        en: "We are celebrating 2027 with a joint paper, hoping for a productive year and for the chance to make a difference."
+      image: "events/2027-yeni-yil-tr.png"
+      image_en: "events/2027-new-year-en.png"
+      image_tall: true
+
     - when: { tr: "3 Aralık 2026", en: "3 December 2026" }
       type: { tr: "Panel", en: "Panel" }
       title:

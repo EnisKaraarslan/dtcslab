@@ -260,3 +260,7 @@ p { margin: 0 0 1em; }
 .note.first { margin-top: 0; }
 .band .wrap > .plist { max-width: 52rem; }
 .pubs .chip { margin-right: .35rem; vertical-align: .08em; }
+
+/* Dikey görsel (afiş, infografik): kırpılmadan gösterilir */
+.shot.inline.tall { max-width: 340px; }
+.shot.inline.tall img { aspect-ratio: auto; height: auto; object-fit: contain; }

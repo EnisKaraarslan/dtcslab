@@ -33,7 +33,9 @@
             <strong>{{ e.title[L] }}</strong>
             {%- if e.text %}<p>{{ e.text[L] }}</p>{% endif %}
             {%- if e.image and e.image != "" %}
-            <a class="shot inline" href="{{ '/assets/' | append: e.image | relative_url }}" data-caption="{{ e.title[L] }}"><img src="{{ '/assets/' | append: e.image | relative_url }}" alt="{{ e.title[L] }}" loading="lazy"></a>
+            {%- assign img = e.image -%}
+            {%- if L == "en" and e.image_en -%}{%- assign img = e.image_en -%}{%- endif %}
+            <a class="shot inline{% if e.image_tall %} tall{% endif %}" href="{{ '/assets/' | append: img | relative_url }}" data-caption="{{ e.title[L] }}"><img src="{{ '/assets/' | append: img | relative_url }}" alt="{{ e.title[L] }}" loading="lazy"></a>
             {%- endif %}
             <p class="links">
               {%- if e.place %}<span class="team">{{ e.place[L] }}</span>{% endif %}
